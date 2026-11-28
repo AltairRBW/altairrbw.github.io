@@ -25,12 +25,67 @@
         }
     });
 
-    // Load data.json (same folder). Accepts camelCase or snake_case keys.
+    // Load the synchronized snapshots from AltairWeb/data.
     const pick = (o, ...k) => {
         for (const x of k) if (o[x] !== undefined && o[x] !== null) return o[x];
         return undefined;
     };
     const num = (v) => Number(v) || 0;
+    const first = (...values) => values.find((value) => value !== undefined && value !== null);
+    const normalizeSynced = (raw, leaderboardRaw, statsRaw) => {
+        const statsPlayers = (statsRaw && statsRaw.players) || {};
+        const modeRows = Object.entries((leaderboardRaw && leaderboardRaw.modes) || {}).flatMap(([modeId, value]) => {
+            const rows = Array.isArray(value) ? value : value.players || [];
+            return rows.map((row) => ({ ...row, mode_id: row.mode_id || modeId }));
+        });
+        const normalizePlayer = (p, modeStats = {}, profile = {}) => {
+            const stats = modeStats.stats || p.stats || {};
+            return {
+                ign: String(pick(p, "ign", "name", "username") || "Unknown"),
+                discordId: pick(p, "discord_id", "discordId"),
+                avatarUrl: pick(p, "avatar_url", "avatarUrl") || pick(profile, "avatarUrl", "avatar_url"),
+                modeId: pick(p, "mode_id", "modeId"),
+                elo: num(pick(p, "elo", "rating")),
+                peak: num(pick(p, "peak", "peak_elo", "peakElo", "highest_elo", "elo")),
+                wins: num(first(p.wins, modeStats.wins)),
+                losses: num(first(p.losses, modeStats.losses)),
+                gamesPlayed: num(first(p.games_played, p.gamesPlayed, modeStats.games_played)),
+                kills: num(first(p.kills, stats.kills)),
+                deaths: num(first(p.deaths, stats.deaths)),
+                finalKills: num(first(p.finalKills, p.final_kills, stats.final_kills)),
+                finalDeaths: num(first(p.finalDeaths, p.final_deaths, stats.final_deaths)),
+                beds: num(first(p.beds, p.bedsBroken, p.beds_broken, stats.beds_destroyed)),
+                emeralds: num(first(p.emeralds, stats.mid_emeralds)),
+                mvps: num(first(p.mvps, p.mvp, stats.mvp)),
+                streak: pick(p, "streak") || "–",
+                tier: first(p.tier, p.current_rank, modeStats.current_rank) || "Unranked",
+                game: pick(p, "game", "mode_name") || pick(raw, "game") || "Bedwars",
+                history: (pick(p, "history", "elo_history", "eloHistory") || []).map(Number),
+                stats,
+            };
+        };
+        const sourcePlayers = Array.isArray(raw) ? raw : raw.players || [];
+        const profiles = sourcePlayers.map((player) => {
+            const owner = statsPlayers[String(player.discord_id)] || {};
+            const modeStats = player.mode_id && owner.modes ? owner.modes[player.mode_id] || {} : {};
+            return normalizePlayer(player, modeStats);
+        });
+        const profileByDiscordId = new Map(
+            profiles.filter((player) => player.discordId != null).map((player) => [String(player.discordId), player]),
+        );
+        const ranked = modeRows.map((row) => {
+            const owner = statsPlayers[String(row.discord_id)] || {};
+            const modeStats = row.mode_id && owner.modes ? owner.modes[row.mode_id] || {} : {};
+            return normalizePlayer(row, modeStats, profileByDiscordId.get(String(row.discord_id)));
+        });
+        return {
+            season: String(pick(raw, "season") ?? ALTAIR_DATA.season),
+            game: pick(raw, "game") || ALTAIR_DATA.game,
+            updated: pick(raw, "updated", "generated_at") || "",
+            players: profiles.length ? profiles : ranked,
+            leaderboard: ranked.length ? ranked : profiles.filter((player) => player.gamesPlayed > 0),
+        };
+    };
     const normalize = (raw) => {
         const list = Array.isArray(raw) ? raw : raw.players || [];
         return {
@@ -58,18 +113,32 @@
         };
     };
     try {
-        const res = await fetch("data.json", { cache: "no-store" });
-        if (!res.ok) throw new Error(res.status);
-        Object.assign(ALTAIR_DATA, normalize(await res.json()));
+        const [dataRes, leaderboardRes, statsRes] = await Promise.all([
+            fetch("data/data.json", { cache: "no-store" }),
+            fetch("data/leaderboard.json", { cache: "no-store" }),
+            fetch("data/player_stats.json", { cache: "no-store" }),
+        ]);
+        if (!dataRes.ok || !leaderboardRes.ok || !statsRes.ok) {
+            throw new Error(`data=${dataRes.status}; leaderboard=${leaderboardRes.status}; stats=${statsRes.status}`);
+        }
+        Object.assign(
+            ALTAIR_DATA,
+            normalizeSynced(await dataRes.json(), await leaderboardRes.json(), await statsRes.json()),
+        );
     } catch (err) {
         const m = document.querySelector("main");
         if (m)
             m.insertAdjacentHTML(
                 "afterbegin",
-                `<div class="panel not-found"><h3>Couldn't load data.json</h3><p class="muted">Check that data.json sits next to index.html and is valid JSON. Browsers block file loading from disk, so open the site through a local server such as VS Code Live Server.</p></div>`,
+                `<div class="panel not-found"><h3>Couldn't load synchronized stats</h3><p class="muted">Check the files in data/ and open the site through a local server such as VS Code Live Server.</p></div>`,
             );
     }
-    const ranked = [...ALTAIR_DATA.players].sort((a, b) => b.elo - a.elo).map((p, i) => ({ ...p, rank: i + 1 }));
+    const ranked = [...(ALTAIR_DATA.leaderboard || ALTAIR_DATA.players)]
+        .sort((a, b) => b.elo - a.elo)
+        .map((p, i) => ({ ...p, rank: i + 1 }));
+    const avatarMarkup = (p, className) => p.avatarUrl
+        ? `<img class="${className}" src="${p.avatarUrl}" alt="" loading="lazy">`
+        : `<span class="${className}">${initials(p.ign)}</span>`;
     document.querySelectorAll("[data-season]").forEach((e) => (e.textContent = ALTAIR_DATA.season));
     document.querySelectorAll("[data-count]").forEach((e) => (e.textContent = ranked.length));
     document.querySelectorAll("[data-top]").forEach((e) => (e.textContent = ranked.length ? ranked[0].elo : "–"));
@@ -79,7 +148,7 @@
     const rowMarkup = (p, rank) => `
     <a class="preview-row player-row" href="${playerUrl(p.ign)}">
       <span class="rank-number">${String(rank).padStart(2, "0")}</span>
-      <span class="player-cell"><span class="avatar-fallback">${initials(p.ign)}</span><strong>${p.ign}</strong></span>
+      <span class="player-cell">${avatarMarkup(p, "avatar-fallback")}<strong>${p.ign}</strong></span>
       <strong class="elo-value">${p.elo}</strong>
       <span>${p.wins}W – ${p.losses}L</span>
       <span>${fmt(altairWinRate(p), 1)}%</span>
@@ -112,7 +181,7 @@
                           (p, i) => `
         <tr>
           <td class="rank-number">${String(i + 1).padStart(2, "0")}</td>
-          <td><a class="table-player" href="${playerUrl(p.ign)}"><span class="avatar-fallback">${initials(p.ign)}</span><strong>${p.ign}</strong></a></td>
+          <td><a class="table-player" href="${playerUrl(p.ign)}">${avatarMarkup(p, "avatar-fallback")}<strong>${p.ign}</strong></a></td>
           <td class="elo-value">${p.elo}</td><td>${p.wins}W – ${p.losses}L</td>
           <td>${fmt(altairWinRate(p), 1)}%</td><td>${fmt(altairKdr(p), 2)}</td><td>${p.peak}</td>
         </tr>`,
@@ -137,7 +206,7 @@
                       .map(
                           (p) => `
         <a class="directory-card panel" href="${playerUrl(p.ign)}">
-          <div class="directory-top"><span class="avatar-large">${initials(p.ign)}</span><span class="mono muted">#${p.rank}</span></div>
+          <div class="directory-top">${avatarMarkup(p, "avatar-large")}<span class="mono muted">#${p.rank}</span></div>
           <h3>${p.ign}</h3><span class="muted small">${p.game}</span>
           <div class="directory-elo"><span class="eyebrow">Current Elo</span><strong>${p.elo}</strong></div>
           <div class="directory-foot"><span>${p.wins}W – ${p.losses}L</span><span>${fmt(altairWinRate(p), 1)}% WR</span><span>View profile</span></div>
@@ -177,7 +246,7 @@
                 )
                 .join(" ");
             profileContent.innerHTML = `
-        <div class="profile-heading"><div><div class="page-kicker"><span class="status-dot"></span> Player profile · Ranked Bedwars</div><h1>${p.ign}</h1><div class="profile-sub">${p.tier} <span>·</span> ${p.game}</div></div><div class="profile-rank">Global position<strong>#${p.rank}<small> / ${ranked.length}</small></strong></div></div>
+        <div class="profile-heading"><div><div class="page-kicker"><span class="status-dot"></span> Player profile · Ranked Bedwars</div><div class="profile-name">${avatarMarkup(p, "profile-avatar")}<h1>${p.ign}</h1></div><div class="profile-sub">${p.tier} <span>·</span> ${p.game}</div></div><div class="profile-rank">Global position<strong>#${p.rank}<small> / ${ranked.length}</small></strong></div></div>
         <section class="profile-summary panel">
           <div class="elo-block"><span class="eyebrow">Current Elo</span><strong>${p.elo}</strong><span class="muted">PEAK ${p.peak}</span></div>
           <div class="summary-stat"><span>RECORD</span><strong>${p.wins}W–${p.losses}L</strong></div>

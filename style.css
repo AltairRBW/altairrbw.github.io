@@ -374,6 +374,7 @@ a.preview-row:hover {
     width: 34px;
     height: 34px;
     font-size: 12px;
+    object-fit: cover;
 }
 .avatar-large {
     width: 56px;
@@ -570,6 +571,18 @@ select {
 .profile-sub {
     color: var(--muted);
     margin-top: 10px;
+}
+.profile-name {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+.profile-avatar {
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex: 0 0 auto;
 }
 .profile-rank {
     text-align: right;

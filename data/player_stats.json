@@ -1,0 +1,147 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-11-28T17:18:19.704755+00:00",
+  "summary": {
+    "registered_players": 5,
+    "ranked_players": 0,
+    "leaderboard_entries": 5,
+    "modes": 1
+  },
+  "players": {
+    "624191654282395648": {
+      "discord_id": 624191654282395648,
+      "username": "TipDuuy3010",
+      "modes": {
+        "bedwars_squads": {
+          "elo": 570,
+          "highest_elo": 570,
+          "season_peak_elo": 570,
+          "wins": 1,
+          "losses": 0,
+          "games_played": 1,
+          "quits": 0,
+          "current_rank": "Gold",
+          "win_rate": 100.0,
+          "kdr": 8.0,
+          "stats": {
+            "beds_destroyed": 20,
+            "final_kills": 300,
+            "final_deaths": 40,
+            "kills": 480,
+            "deaths": 60,
+            "mid_emeralds": 1600,
+            "mvp": 20
+          }
+        }
+      }
+    },
+    "750196117018378280": {
+      "discord_id": 750196117018378280,
+      "username": "Kqn1k",
+      "modes": {
+        "bedwars_squads": {
+          "elo": 0,
+          "highest_elo": 0,
+          "season_peak_elo": 0,
+          "wins": 44,
+          "losses": 0,
+          "games_played": 44,
+          "quits": 0,
+          "current_rank": "Unranked",
+          "win_rate": 100.0,
+          "kdr": 0.0,
+          "stats": {
+            "beds_destroyed": 0,
+            "final_kills": 0,
+            "final_deaths": 0,
+            "kills": 0,
+            "deaths": 0,
+            "mid_emeralds": 0,
+            "mvp": 0
+          }
+        }
+      }
+    },
+    "1076541222887379028": {
+      "discord_id": 1076541222887379028,
+      "username": "nokqrii",
+      "modes": {
+        "bedwars_squads": {
+          "elo": 500,
+          "highest_elo": 500,
+          "season_peak_elo": 500,
+          "wins": 44,
+          "losses": 12,
+          "games_played": 56,
+          "quits": 0,
+          "current_rank": "Gold",
+          "win_rate": 78.57,
+          "kdr": 11.27,
+          "stats": {
+            "beds_destroyed": 0,
+            "final_kills": 0,
+            "final_deaths": 0,
+            "kills": 789,
+            "deaths": 70,
+            "mid_emeralds": 1700,
+            "mvp": 0
+          }
+        }
+      }
+    },
+    "1522299423554535479": {
+      "discord_id": 1522299423554535479,
+      "username": "iDvsk",
+      "modes": {
+        "bedwars_squads": {
+          "elo": 0,
+          "highest_elo": 0,
+          "season_peak_elo": 0,
+          "wins": 2,
+          "losses": 1,
+          "games_played": 3,
+          "quits": 0,
+          "current_rank": "Unranked",
+          "win_rate": 66.67,
+          "kdr": 0.0,
+          "stats": {
+            "beds_destroyed": 0,
+            "final_kills": 0,
+            "final_deaths": 0,
+            "kills": 0,
+            "deaths": 0,
+            "mid_emeralds": 0,
+            "mvp": 0
+          }
+        }
+      }
+    },
+    "1565602118545571920": {
+      "discord_id": 1565602118545571920,
+      "username": "testing altair#3579",
+      "modes": {
+        "bedwars_squads": {
+          "elo": 0,
+          "highest_elo": 0,
+          "season_peak_elo": 0,
+          "wins": 0,
+          "losses": 0,
+          "games_played": 0,
+          "quits": 0,
+          "current_rank": "Unranked",
+          "win_rate": 0.0,
+          "kdr": 0.0,
+          "stats": {
+            "beds_destroyed": 0,
+            "final_kills": 0,
+            "final_deaths": 0,
+            "kills": 0,
+            "deaths": 0,
+            "mid_emeralds": 0,
+            "mvp": 0
+          }
+        }
+      }
+    }
+  }
+}
