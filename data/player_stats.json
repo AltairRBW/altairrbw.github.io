@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T16:39:56.449901+00:00",
+  "generated_at": "2026-11-29T16:41:12.187079+00:00",
   "summary": {
     "registered_players": 5,
     "ranked_players": 0,
@@ -94,7 +94,7 @@
       "username": "iDvsk",
       "modes": {
         "bedwars_squads": {
-          "elo": 43,
+          "elo": 42,
           "highest_elo": 43,
           "season_peak_elo": 43,
           "wins": 0,

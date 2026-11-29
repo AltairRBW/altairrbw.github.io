@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T16:39:56.449901+00:00",
-  "updated": "2026-11-29T16:39:56.449901+00:00",
+  "generated_at": "2026-11-29T16:41:12.187079+00:00",
+  "updated": "2026-11-29T16:41:12.187079+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -67,7 +67,7 @@
       "avatar_url": "https://cdn.discordapp.com/avatars/1522299423554535479/9b350900e68e8b806251ceff628de92d.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
-      "elo": 43,
+      "elo": 42,
       "peak": 43,
       "wins": 0,
       "losses": 3,
