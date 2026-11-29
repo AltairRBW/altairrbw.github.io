@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T16:37:56.280833+00:00",
+  "generated_at": "2026-11-29T16:38:41.176173+00:00",
   "summary": {
     "registered_players": 5,
     "ranked_players": 0,
@@ -97,12 +97,12 @@
           "elo": 0,
           "highest_elo": 0,
           "season_peak_elo": 0,
-          "wins": 0,
+          "wins": 4,
           "losses": 3,
-          "games_played": 3,
+          "games_played": 7,
           "quits": 0,
           "current_rank": "Unranked",
-          "win_rate": 0.0,
+          "win_rate": 57.14,
           "kdr": 0.0,
           "stats": {
             "beds_destroyed": 0,

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T16:37:56.280833+00:00",
-  "updated": "2026-11-29T16:37:56.280833+00:00",
+  "generated_at": "2026-11-29T16:38:41.176173+00:00",
+  "updated": "2026-11-29T16:38:41.176173+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -93,10 +93,10 @@
       "game": "BedWars",
       "elo": 0,
       "peak": 0,
-      "wins": 0,
+      "wins": 4,
       "losses": 3,
-      "games_played": 3,
-      "win_rate": 0.0,
+      "games_played": 7,
+      "win_rate": 57.14,
       "kills": 0,
       "deaths": 0,
       "final_kills": 0,
