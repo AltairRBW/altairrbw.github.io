@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T17:18:19.704755+00:00",
+  "generated_at": "2026-11-29T16:34:19.156943+00:00",
   "summary": {
     "registered_players": 5,
     "ranked_players": 0,
@@ -13,12 +13,12 @@
       "username": "TipDuuy3010",
       "modes": {
         "bedwars_squads": {
-          "elo": 570,
-          "highest_elo": 570,
-          "season_peak_elo": 570,
-          "wins": 1,
+          "elo": 571,
+          "highest_elo": 571,
+          "season_peak_elo": 571,
+          "wins": 2,
           "losses": 0,
-          "games_played": 1,
+          "games_played": 2,
           "quits": 0,
           "current_rank": "Gold",
           "win_rate": 100.0,
@@ -97,12 +97,12 @@
           "elo": 0,
           "highest_elo": 0,
           "season_peak_elo": 0,
-          "wins": 2,
-          "losses": 1,
-          "games_played": 3,
+          "wins": 0,
+          "losses": 2,
+          "games_played": 2,
           "quits": 0,
           "current_rank": "Unranked",
-          "win_rate": 66.67,
+          "win_rate": 0.0,
           "kdr": 0.0,
           "stats": {
             "beds_destroyed": 0,
