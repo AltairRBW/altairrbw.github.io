@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T14:47:36.833864+00:00",
-  "updated": "2026-12-12T14:47:36.833864+00:00",
+  "generated_at": "2026-12-12T15:13:41.485362+00:00",
+  "updated": "2026-12-12T15:13:41.485362+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -981,7 +981,7 @@
       "player_id": 20,
       "ign": "TipDuy3010",
       "username": "TipDuy3010",
-      "avatar_url": "https://cdn.discordapp.com/embed/avatars/3.png",
+      "avatar_url": "https://cdn.discordapp.com/avatars/624191654282395648/3c2b491ae704c0d3c8fe3019beec5ac9.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 52,
