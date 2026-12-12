@@ -1,7 +1,6 @@
 (async () => {
     const $ = (selector, root = document) => root.querySelector(selector);
     const fmt = (n, digits = 0) => Number(n).toFixed(digits);
-    const initials = (name) => name.slice(0, 2).toUpperCase();
     const playerUrl = (name) => `player.html?ign=${encodeURIComponent(name)}`;
 
     // Mobile navigation
@@ -41,7 +40,8 @@
         const normalizePlayer = (p, modeStats = {}, profile = {}) => {
             const stats = modeStats.stats || p.stats || {};
             return {
-                ign: String(pick(p, "ign", "name", "username") || "Unknown"),
+                playerId: pick(p, "player_id", "playerId"),
+                ign: String(pick(profile, "ign") || pick(p, "ign", "name", "username") || "Unknown"),
                 discordId: pick(p, "discord_id", "discordId"),
                 avatarUrl: pick(p, "avatar_url", "avatarUrl") || pick(profile, "avatarUrl", "avatar_url"),
                 modeId: pick(p, "mode_id", "modeId"),
@@ -73,10 +73,18 @@
         const profileByDiscordId = new Map(
             profiles.filter((player) => player.discordId != null).map((player) => [String(player.discordId), player]),
         );
+        const profileByPlayerId = new Map(
+            profiles
+                .filter((player) => player.playerId != null)
+                .map((player) => [String(player.playerId), player]),
+        );
         const ranked = modeRows.map((row) => {
             const owner = statsPlayers[String(row.discord_id)] || {};
             const modeStats = row.mode_id && owner.modes ? owner.modes[row.mode_id] || {} : {};
-            return normalizePlayer(row, modeStats, profileByDiscordId.get(String(row.discord_id)));
+            const profile =
+                profileByPlayerId.get(String(row.player_id)) ||
+                profileByDiscordId.get(String(row.discord_id));
+            return normalizePlayer(row, modeStats, profile);
         });
         return {
             season: String(pick(raw, "season") ?? ALTAIR_DATA.season),
@@ -136,9 +144,8 @@
     const ranked = [...(ALTAIR_DATA.leaderboard || ALTAIR_DATA.players)]
         .sort((a, b) => b.elo - a.elo)
         .map((p, i) => ({ ...p, rank: i + 1 }));
-    const avatarMarkup = (p, className) => p.avatarUrl
-        ? `<img class="${className}" src="${p.avatarUrl}" alt="" loading="lazy">`
-        : `<span class="${className}">${initials(p.ign)}</span>`;
+    const avatarMarkup = (p, className) =>
+        `<img class="${className}" src="${p.avatarUrl && !p.avatarUrl.includes('/embed/avatars/') ? p.avatarUrl : "discorddefault.jpg"}" alt="" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='discorddefault.jpg'">`;
     document.querySelectorAll("[data-season]").forEach((e) => (e.textContent = ALTAIR_DATA.season));
     document.querySelectorAll("[data-count]").forEach((e) => (e.textContent = ranked.length));
     document.querySelectorAll("[data-top]").forEach((e) => (e.textContent = ranked.length ? ranked[0].elo : "–"));
@@ -155,7 +162,18 @@
     </a>`;
 
     const homeLeaderboard = $("#homeLeaderboard");
-    if (homeLeaderboard) homeLeaderboard.innerHTML = ranked.map((p, i) => rowMarkup(p, i + 1)).join("");
+    const homeLeaderboardLimit = $("#homeLeaderboardLimit");
+    if (homeLeaderboard && homeLeaderboardLimit) {
+        const renderHomeLeaderboard = () => {
+            const limit = homeLeaderboardLimit.value === "all" ? ranked.length : Number(homeLeaderboardLimit.value);
+            homeLeaderboard.innerHTML = ranked
+                .slice(0, limit)
+                .map((p, i) => rowMarkup(p, i + 1))
+                .join("");
+        };
+        homeLeaderboardLimit.addEventListener("change", renderHomeLeaderboard);
+        renderHomeLeaderboard();
+    }
 
     // Full leaderboard with search and sort
     const leaderboardBody = $("#leaderboardBody");
