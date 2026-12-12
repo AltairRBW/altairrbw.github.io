@@ -205,6 +205,9 @@ h2 span {
 .hero h1 span {
     padding-right: 0.08em;
 }
+.section-heading h2 span {
+    padding-right: 0.08em;
+}
 .hero-actions {
     display: flex;
     gap: 14px;
