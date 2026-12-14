@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T10:47:04.298210+00:00",
-  "updated": "2026-12-14T10:47:04.298210+00:00",
+  "generated_at": "2026-12-14T10:53:14.609935+00:00",
+  "updated": "2026-12-14T10:53:14.609935+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -751,7 +751,7 @@
       "player_id": 2,
       "ign": "iDvsk",
       "username": "iDvsk",
-      "avatar_url": "https://cdn.discordapp.com/embed/avatars/1.png",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1522299423554535479/0245b7ce63586aacd20f645ba538e8f9.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 59,
