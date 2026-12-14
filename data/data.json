@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T16:19:53.332257+00:00",
-  "updated": "2026-12-12T16:19:53.332257+00:00",
+  "generated_at": "2026-12-14T10:47:04.298210+00:00",
+  "updated": "2026-12-14T10:47:04.298210+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -1142,7 +1142,7 @@
       "player_id": 168,
       "ign": "morsdnc",
       "username": "morsdnc",
-      "avatar_url": "https://cdn.discordapp.com/embed/avatars/1.png",
+      "avatar_url": "https://cdn.discordapp.com/avatars/440088105651798036/73c7415a542ab91ceeabbefb8600a085.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 43,
