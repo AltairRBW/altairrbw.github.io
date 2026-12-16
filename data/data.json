@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T11:23:25.090912+00:00",
-  "updated": "2026-12-14T11:23:25.090912+00:00",
+  "generated_at": "2026-12-16T09:30:47.142071+00:00",
+  "updated": "2026-12-16T09:30:47.142071+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -429,7 +429,7 @@
       "player_id": 5,
       "ign": "zdvwn",
       "username": "zdvwn",
-      "avatar_url": "https://cdn.discordapp.com/embed/avatars/5.png",
+      "avatar_url": "https://cdn.discordapp.com/avatars/750196117018378280/1b5d2634610970af6abf78454764baa0.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 87,
@@ -1027,7 +1027,7 @@
       "player_id": 19,
       "ign": "Gren9495",
       "username": "Gren9495",
-      "avatar_url": "https://cdn.discordapp.com/embed/avatars/1.png",
+      "avatar_url": "https://cdn.discordapp.com/avatars/821656670722850826/ece272fb83d06b1438a4cabb7022e4ae.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 46,
