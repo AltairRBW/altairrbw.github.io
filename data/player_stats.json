@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T14:47:36.833864+00:00",
+  "generated_at": "2026-12-16T11:45:53.068367+00:00",
   "summary": {
     "registered_players": 214,
     "ranked_players": 0,
@@ -10,6 +10,7 @@
   "players": {
     "1": {
       "player_id": 1,
+      "ign": "ricemonster08",
       "username": "ricemonster08",
       "modes": {
         "bedwars_squads": {
@@ -37,6 +38,7 @@
     },
     "2": {
       "player_id": 2,
+      "ign": "iDvsk",
       "username": "iDvsk",
       "modes": {
         "bedwars_squads": {
@@ -64,6 +66,7 @@
     },
     "3": {
       "player_id": 3,
+      "ign": "ashyo",
       "username": "ashyo",
       "modes": {
         "bedwars_squads": {
@@ -91,6 +94,7 @@
     },
     "4": {
       "player_id": 4,
+      "ign": "pointedfish",
       "username": "pointedfish",
       "modes": {
         "bedwars_squads": {
@@ -118,6 +122,7 @@
     },
     "5": {
       "player_id": 5,
+      "ign": "zdvwn",
       "username": "zdvwn",
       "modes": {
         "bedwars_squads": {
@@ -145,6 +150,7 @@
     },
     "6": {
       "player_id": 6,
+      "ign": "hxrbcorgix",
       "username": "hxrbcorgix",
       "modes": {
         "bedwars_squads": {
@@ -172,6 +178,7 @@
     },
     "7": {
       "player_id": 7,
+      "ign": "nokqrii",
       "username": "nokqrii",
       "modes": {
         "bedwars_squads": {
@@ -199,6 +206,7 @@
     },
     "8": {
       "player_id": 8,
+      "ign": "favistic",
       "username": "favistic",
       "modes": {
         "bedwars_squads": {
@@ -226,6 +234,7 @@
     },
     "9": {
       "player_id": 9,
+      "ign": "KeLLyy1677",
       "username": "KeLLyy1677",
       "modes": {
         "bedwars_squads": {
@@ -253,6 +262,7 @@
     },
     "10": {
       "player_id": 10,
+      "ign": "4ceiii_",
       "username": "4ceiii_",
       "modes": {
         "bedwars_squads": {
@@ -280,6 +290,7 @@
     },
     "11": {
       "player_id": 11,
+      "ign": "iicxo",
       "username": "iicxo",
       "modes": {
         "bedwars_squads": {
@@ -307,6 +318,7 @@
     },
     "12": {
       "player_id": 12,
+      "ign": "zdvwn",
       "username": "zdvwn",
       "modes": {
         "bedwars_squads": {
@@ -334,6 +346,7 @@
     },
     "13": {
       "player_id": 13,
+      "ign": "shulzshura",
       "username": "shulzshura",
       "modes": {
         "bedwars_squads": {
@@ -361,6 +374,7 @@
     },
     "14": {
       "player_id": 14,
+      "ign": "kdrmi",
       "username": "kdrmi",
       "modes": {
         "bedwars_squads": {
@@ -388,6 +402,7 @@
     },
     "15": {
       "player_id": 15,
+      "ign": "shockingeye",
       "username": "shockingeye",
       "modes": {
         "bedwars_squads": {
@@ -415,6 +430,7 @@
     },
     "16": {
       "player_id": 16,
+      "ign": "slcyer_",
       "username": "slcyer_",
       "modes": {
         "bedwars_squads": {
@@ -442,6 +458,7 @@
     },
     "17": {
       "player_id": 17,
+      "ign": "sushantfx_",
       "username": "sushantfx_",
       "modes": {
         "bedwars_squads": {
@@ -469,6 +486,7 @@
     },
     "18": {
       "player_id": 18,
+      "ign": "xqhrl",
       "username": "xqhrl",
       "modes": {
         "bedwars_squads": {
@@ -496,6 +514,7 @@
     },
     "19": {
       "player_id": 19,
+      "ign": "Gren9495",
       "username": "Gren9495",
       "modes": {
         "bedwars_squads": {
@@ -523,6 +542,7 @@
     },
     "20": {
       "player_id": 20,
+      "ign": "TipDuy3010",
       "username": "TipDuy3010",
       "modes": {
         "bedwars_squads": {
@@ -550,6 +570,7 @@
     },
     "21": {
       "player_id": 21,
+      "ign": "Just 8 cps",
       "username": "Just 8 cps",
       "modes": {
         "bedwars_squads": {
@@ -577,6 +598,7 @@
     },
     "22": {
       "player_id": 22,
+      "ign": "stellard1pto",
       "username": "stellard1pto",
       "modes": {
         "bedwars_squads": {
@@ -604,6 +626,7 @@
     },
     "23": {
       "player_id": 23,
+      "ign": "tonyisher",
       "username": "tonyisher",
       "modes": {
         "bedwars_squads": {
@@ -631,6 +654,7 @@
     },
     "24": {
       "player_id": 24,
+      "ign": "elk9909_",
       "username": "elk9909_",
       "modes": {
         "bedwars_squads": {
@@ -658,6 +682,7 @@
     },
     "25": {
       "player_id": 25,
+      "ign": "blakeajatlee",
       "username": "blakeajatlee",
       "modes": {
         "bedwars_squads": {
@@ -685,6 +710,7 @@
     },
     "26": {
       "player_id": 26,
+      "ign": "kallen79",
       "username": "kallen79",
       "modes": {
         "bedwars_squads": {
@@ -712,6 +738,7 @@
     },
     "27": {
       "player_id": 27,
+      "ign": "xwqissbedwars",
       "username": "xwqissbedwars",
       "modes": {
         "bedwars_squads": {
@@ -739,6 +766,7 @@
     },
     "28": {
       "player_id": 28,
+      "ign": "srml.",
       "username": "srml.",
       "modes": {
         "bedwars_squads": {
@@ -766,6 +794,7 @@
     },
     "29": {
       "player_id": 29,
+      "ign": "joni9112.",
       "username": "joni9112.",
       "modes": {
         "bedwars_squads": {
@@ -793,6 +822,7 @@
     },
     "30": {
       "player_id": 30,
+      "ign": "ayumu_1936",
       "username": "ayumu_1936",
       "modes": {
         "bedwars_squads": {
@@ -820,6 +850,7 @@
     },
     "31": {
       "player_id": 31,
+      "ign": "mimi.toast",
       "username": "mimi.toast",
       "modes": {
         "bedwars_squads": {
@@ -847,6 +878,7 @@
     },
     "32": {
       "player_id": 32,
+      "ign": "reuiin",
       "username": "reuiin",
       "modes": {
         "bedwars_squads": {
@@ -874,6 +906,7 @@
     },
     "33": {
       "player_id": 33,
+      "ign": "hives dj",
       "username": "hives dj",
       "modes": {
         "bedwars_squads": {
@@ -901,6 +934,7 @@
     },
     "34": {
       "player_id": 34,
+      "ign": "yo_kemii",
       "username": "yo_kemii",
       "modes": {
         "bedwars_squads": {
@@ -928,6 +962,7 @@
     },
     "35": {
       "player_id": 35,
+      "ign": ".akqza",
       "username": ".akqza",
       "modes": {
         "bedwars_squads": {
@@ -955,6 +990,7 @@
     },
     "36": {
       "player_id": 36,
+      "ign": "vWxndrq",
       "username": "vWxndrq",
       "modes": {
         "bedwars_squads": {
@@ -982,6 +1018,7 @@
     },
     "37": {
       "player_id": 37,
+      "ign": "gumball01",
       "username": "gumball01",
       "modes": {
         "bedwars_squads": {
@@ -1009,6 +1046,7 @@
     },
     "38": {
       "player_id": 38,
+      "ign": "1z0q",
       "username": "1z0q",
       "modes": {
         "bedwars_squads": {
@@ -1036,6 +1074,7 @@
     },
     "39": {
       "player_id": 39,
+      "ign": "zj0d.",
       "username": "zj0d.",
       "modes": {
         "bedwars_squads": {
@@ -1063,6 +1102,7 @@
     },
     "40": {
       "player_id": 40,
+      "ign": "mxzvz",
       "username": "mxzvz",
       "modes": {
         "bedwars_squads": {
@@ -1090,6 +1130,7 @@
     },
     "41": {
       "player_id": 41,
+      "ign": "ezqmm_42407",
       "username": "ezqmm_42407",
       "modes": {
         "bedwars_squads": {
@@ -1117,6 +1158,7 @@
     },
     "42": {
       "player_id": 42,
+      "ign": "pinwall",
       "username": "pinwall",
       "modes": {
         "bedwars_squads": {
@@ -1144,6 +1186,7 @@
     },
     "43": {
       "player_id": 43,
+      "ign": "forensicleaf.",
       "username": "forensicleaf.",
       "modes": {
         "bedwars_squads": {
@@ -1171,6 +1214,7 @@
     },
     "44": {
       "player_id": 44,
+      "ign": "yzkb",
       "username": "yzkb",
       "modes": {
         "bedwars_squads": {
@@ -1198,6 +1242,7 @@
     },
     "45": {
       "player_id": 45,
+      "ign": "z1nu7",
       "username": "z1nu7",
       "modes": {
         "bedwars_squads": {
@@ -1225,6 +1270,7 @@
     },
     "46": {
       "player_id": 46,
+      "ign": "kna.08",
       "username": "kna.08",
       "modes": {
         "bedwars_squads": {
@@ -1252,6 +1298,7 @@
     },
     "47": {
       "player_id": 47,
+      "ign": "piri01557",
       "username": "piri01557",
       "modes": {
         "bedwars_squads": {
@@ -1279,6 +1326,7 @@
     },
     "48": {
       "player_id": 48,
+      "ign": "sy3f0x",
       "username": "sy3f0x",
       "modes": {
         "bedwars_squads": {
@@ -1306,6 +1354,7 @@
     },
     "49": {
       "player_id": 49,
+      "ign": "xqualxii",
       "username": "xqualxii",
       "modes": {
         "bedwars_squads": {
@@ -1333,6 +1382,7 @@
     },
     "50": {
       "player_id": 50,
+      "ign": "meganfoxlvr",
       "username": "meganfoxlvr",
       "modes": {
         "bedwars_squads": {
@@ -1360,6 +1410,7 @@
     },
     "51": {
       "player_id": 51,
+      "ign": "radmkk",
       "username": "radmkk",
       "modes": {
         "bedwars_squads": {
@@ -1387,6 +1438,7 @@
     },
     "52": {
       "player_id": 52,
+      "ign": "hollup",
       "username": "hollup",
       "modes": {
         "bedwars_squads": {
@@ -1414,6 +1466,7 @@
     },
     "53": {
       "player_id": 53,
+      "ign": "beforehours",
       "username": "beforehours",
       "modes": {
         "bedwars_squads": {
@@ -1441,6 +1494,7 @@
     },
     "54": {
       "player_id": 54,
+      "ign": "doneaccount",
       "username": "doneaccount",
       "modes": {
         "bedwars_squads": {
@@ -1468,6 +1522,7 @@
     },
     "55": {
       "player_id": 55,
+      "ign": "0lisworld",
       "username": "0lisworld",
       "modes": {
         "bedwars_squads": {
@@ -1495,6 +1550,7 @@
     },
     "56": {
       "player_id": 56,
+      "ign": "alex627738",
       "username": "alex627738",
       "modes": {
         "bedwars_squads": {
@@ -1522,6 +1578,7 @@
     },
     "57": {
       "player_id": 57,
+      "ign": "xdqstyw",
       "username": "xdqstyw",
       "modes": {
         "bedwars_squads": {
@@ -1549,6 +1606,7 @@
     },
     "58": {
       "player_id": 58,
+      "ign": "a.erox",
       "username": "a.erox",
       "modes": {
         "bedwars_squads": {
@@ -1576,6 +1634,7 @@
     },
     "59": {
       "player_id": 59,
+      "ign": "iska2iska",
       "username": "iska2iska",
       "modes": {
         "bedwars_squads": {
@@ -1603,6 +1662,7 @@
     },
     "60": {
       "player_id": 60,
+      "ign": "sobering.",
       "username": "sobering.",
       "modes": {
         "bedwars_squads": {
@@ -1630,6 +1690,7 @@
     },
     "61": {
       "player_id": 61,
+      "ign": "xwro",
       "username": "xwro",
       "modes": {
         "bedwars_squads": {
@@ -1657,6 +1718,7 @@
     },
     "62": {
       "player_id": 62,
+      "ign": "xqkaito",
       "username": "xqkaito",
       "modes": {
         "bedwars_squads": {
@@ -1684,6 +1746,7 @@
     },
     "63": {
       "player_id": 63,
+      "ign": "cxcx7",
       "username": "cxcx7",
       "modes": {
         "bedwars_squads": {
@@ -1711,6 +1774,7 @@
     },
     "64": {
       "player_id": 64,
+      "ign": "q6hx",
       "username": "q6hx",
       "modes": {
         "bedwars_squads": {
@@ -1738,6 +1802,7 @@
     },
     "65": {
       "player_id": 65,
+      "ign": "ifeq1",
       "username": "ifeq1",
       "modes": {
         "bedwars_squads": {
@@ -1765,6 +1830,7 @@
     },
     "66": {
       "player_id": 66,
+      "ign": "irfan_thesavage",
       "username": "irfan_thesavage",
       "modes": {
         "bedwars_squads": {
@@ -1792,6 +1858,7 @@
     },
     "67": {
       "player_id": 67,
+      "ign": "iamxenqrl",
       "username": "iamxenqrl",
       "modes": {
         "bedwars_squads": {
@@ -1819,6 +1886,7 @@
     },
     "68": {
       "player_id": 68,
+      "ign": "Shcdzx",
       "username": "Shcdzx",
       "modes": {
         "bedwars_squads": {
@@ -1846,6 +1914,7 @@
     },
     "69": {
       "player_id": 69,
+      "ign": "0bserval",
       "username": "0bserval",
       "modes": {
         "bedwars_squads": {
@@ -1873,6 +1942,7 @@
     },
     "70": {
       "player_id": 70,
+      "ign": "qop.y",
       "username": "qop.y",
       "modes": {
         "bedwars_squads": {
@@ -1900,6 +1970,7 @@
     },
     "71": {
       "player_id": 71,
+      "ign": "chydrate",
       "username": "chydrate",
       "modes": {
         "bedwars_squads": {
@@ -1927,6 +1998,7 @@
     },
     "72": {
       "player_id": 72,
+      "ign": "tx.nmz",
       "username": "tx.nmz",
       "modes": {
         "bedwars_squads": {
@@ -1954,6 +2026,7 @@
     },
     "73": {
       "player_id": 73,
+      "ign": "qslemgamez",
       "username": "qslemgamez",
       "modes": {
         "bedwars_squads": {
@@ -1981,6 +2054,7 @@
     },
     "74": {
       "player_id": 74,
+      "ign": "bqriis",
       "username": "bqriis",
       "modes": {
         "bedwars_squads": {
@@ -2008,6 +2082,7 @@
     },
     "75": {
       "player_id": 75,
+      "ign": "earningosprey89",
       "username": "earningosprey89",
       "modes": {
         "bedwars_squads": {
@@ -2035,6 +2110,7 @@
     },
     "76": {
       "player_id": 76,
+      "ign": "zxrlon",
       "username": "zxrlon",
       "modes": {
         "bedwars_squads": {
@@ -2062,6 +2138,7 @@
     },
     "77": {
       "player_id": 77,
+      "ign": "comboeywa",
       "username": "comboeywa",
       "modes": {
         "bedwars_squads": {
@@ -2089,6 +2166,7 @@
     },
     "78": {
       "player_id": 78,
+      "ign": "dramenko",
       "username": "dramenko",
       "modes": {
         "bedwars_squads": {
@@ -2116,6 +2194,7 @@
     },
     "79": {
       "player_id": 79,
+      "ign": "corlayy",
       "username": "corlayy",
       "modes": {
         "bedwars_squads": {
@@ -2143,6 +2222,7 @@
     },
     "80": {
       "player_id": 80,
+      "ign": "spaceduck7578",
       "username": "spaceduck7578",
       "modes": {
         "bedwars_squads": {
@@ -2170,6 +2250,7 @@
     },
     "81": {
       "player_id": 81,
+      "ign": "v1wiq",
       "username": "v1wiq",
       "modes": {
         "bedwars_squads": {
@@ -2197,6 +2278,7 @@
     },
     "82": {
       "player_id": 82,
+      "ign": "qfgz",
       "username": "qfgz",
       "modes": {
         "bedwars_squads": {
@@ -2224,6 +2306,7 @@
     },
     "83": {
       "player_id": 83,
+      "ign": "mqkh.",
       "username": "mqkh.",
       "modes": {
         "bedwars_squads": {
@@ -2251,6 +2334,7 @@
     },
     "84": {
       "player_id": 84,
+      "ign": "loriblackpro37",
       "username": "loriblackpro37",
       "modes": {
         "bedwars_squads": {
@@ -2278,6 +2362,7 @@
     },
     "85": {
       "player_id": 85,
+      "ign": "_hqsk_",
       "username": "_hqsk_",
       "modes": {
         "bedwars_squads": {
@@ -2305,6 +2390,7 @@
     },
     "86": {
       "player_id": 86,
+      "ign": "rynpxwer",
       "username": "rynpxwer",
       "modes": {
         "bedwars_squads": {
@@ -2332,6 +2418,7 @@
     },
     "87": {
       "player_id": 87,
+      "ign": "h0nri",
       "username": "h0nri",
       "modes": {
         "bedwars_squads": {
@@ -2359,6 +2446,7 @@
     },
     "88": {
       "player_id": 88,
+      "ign": "hiverbw",
       "username": "hiverbw",
       "modes": {
         "bedwars_squads": {
@@ -2386,6 +2474,7 @@
     },
     "89": {
       "player_id": 89,
+      "ign": "w1jix",
       "username": "w1jix",
       "modes": {
         "bedwars_squads": {
@@ -2413,6 +2502,7 @@
     },
     "90": {
       "player_id": 90,
+      "ign": "hqmstxr",
       "username": "hqmstxr",
       "modes": {
         "bedwars_squads": {
@@ -2440,6 +2530,7 @@
     },
     "91": {
       "player_id": 91,
+      "ign": "frann037",
       "username": "frann037",
       "modes": {
         "bedwars_squads": {
@@ -2467,6 +2558,7 @@
     },
     "92": {
       "player_id": 92,
+      "ign": "eutop1",
       "username": "eutop1",
       "modes": {
         "bedwars_squads": {
@@ -2494,6 +2586,7 @@
     },
     "93": {
       "player_id": 93,
+      "ign": "sobr131",
       "username": "sobr131",
       "modes": {
         "bedwars_squads": {
@@ -2521,6 +2614,7 @@
     },
     "94": {
       "player_id": 94,
+      "ign": "7eezeee",
       "username": "7eezeee",
       "modes": {
         "bedwars_squads": {
@@ -2548,6 +2642,7 @@
     },
     "95": {
       "player_id": 95,
+      "ign": "eros_07.",
       "username": "eros_07.",
       "modes": {
         "bedwars_squads": {
@@ -2575,6 +2670,7 @@
     },
     "96": {
       "player_id": 96,
+      "ign": "heftier",
       "username": "heftier",
       "modes": {
         "bedwars_squads": {
@@ -2602,6 +2698,7 @@
     },
     "97": {
       "player_id": 97,
+      "ign": ".jimmy3",
       "username": ".jimmy3",
       "modes": {
         "bedwars_squads": {
@@ -2629,6 +2726,7 @@
     },
     "98": {
       "player_id": 98,
+      "ign": "sdsfdsfsg",
       "username": "sdsfdsfsg",
       "modes": {
         "bedwars_squads": {
@@ -2656,6 +2754,7 @@
     },
     "99": {
       "player_id": 99,
+      "ign": "mxkaql_alt_v2",
       "username": "mxkaql_alt_v2",
       "modes": {
         "bedwars_squads": {
@@ -2683,6 +2782,7 @@
     },
     "100": {
       "player_id": 100,
+      "ign": "snoopieidoit",
       "username": "snoopieidoit",
       "modes": {
         "bedwars_squads": {
@@ -2710,6 +2810,7 @@
     },
     "101": {
       "player_id": 101,
+      "ign": "vernonsemperviret",
       "username": "vernonsemperviret",
       "modes": {
         "bedwars_squads": {
@@ -2737,6 +2838,7 @@
     },
     "102": {
       "player_id": 102,
+      "ign": "ta0h",
       "username": "ta0h",
       "modes": {
         "bedwars_squads": {
@@ -2764,6 +2866,7 @@
     },
     "103": {
       "player_id": 103,
+      "ign": "elektr1xxx",
       "username": "elektr1xxx",
       "modes": {
         "bedwars_squads": {
@@ -2791,6 +2894,7 @@
     },
     "104": {
       "player_id": 104,
+      "ign": "haste9521",
       "username": "haste9521",
       "modes": {
         "bedwars_squads": {
@@ -2818,6 +2922,7 @@
     },
     "105": {
       "player_id": 105,
+      "ign": "hardtobed",
       "username": "hardtobed",
       "modes": {
         "bedwars_squads": {
@@ -2845,6 +2950,7 @@
     },
     "106": {
       "player_id": 106,
+      "ign": "qwamz_",
       "username": "qwamz_",
       "modes": {
         "bedwars_squads": {
@@ -2872,6 +2978,7 @@
     },
     "107": {
       "player_id": 107,
+      "ign": "ihatestyrofoam",
       "username": "ihatestyrofoam",
       "modes": {
         "bedwars_squads": {
@@ -2899,6 +3006,7 @@
     },
     "108": {
       "player_id": 108,
+      "ign": "Altair Ranked#9393",
       "username": "Altair Ranked#9393",
       "modes": {
         "bedwars_squads": {
@@ -2926,6 +3034,7 @@
     },
     "109": {
       "player_id": 109,
+      "ign": "ambynaur",
       "username": "ambynaur",
       "modes": {
         "bedwars_squads": {
@@ -2953,6 +3062,7 @@
     },
     "110": {
       "player_id": 110,
+      "ign": "crstbel",
       "username": "crstbel",
       "modes": {
         "bedwars_squads": {
@@ -2980,6 +3090,7 @@
     },
     "111": {
       "player_id": 111,
+      "ign": "mosrax.",
       "username": "mosrax.",
       "modes": {
         "bedwars_squads": {
@@ -3007,6 +3118,7 @@
     },
     "112": {
       "player_id": 112,
+      "ign": "sxtf1",
       "username": "sxtf1",
       "modes": {
         "bedwars_squads": {
@@ -3034,6 +3146,7 @@
     },
     "113": {
       "player_id": 113,
+      "ign": "snogawd",
       "username": "snogawd",
       "modes": {
         "bedwars_squads": {
@@ -3061,6 +3174,7 @@
     },
     "114": {
       "player_id": 114,
+      "ign": "smxa",
       "username": "smxa",
       "modes": {
         "bedwars_squads": {
@@ -3088,6 +3202,7 @@
     },
     "115": {
       "player_id": 115,
+      "ign": "imwithbooly",
       "username": "imwithbooly",
       "modes": {
         "bedwars_squads": {
@@ -3115,6 +3230,7 @@
     },
     "116": {
       "player_id": 116,
+      "ign": "teazo",
       "username": "teazo",
       "modes": {
         "bedwars_squads": {
@@ -3142,6 +3258,7 @@
     },
     "117": {
       "player_id": 117,
+      "ign": "katsukira1",
       "username": "katsukira1",
       "modes": {
         "bedwars_squads": {
@@ -3169,6 +3286,7 @@
     },
     "118": {
       "player_id": 118,
+      "ign": "nokqriis",
       "username": "nokqriis",
       "modes": {
         "bedwars_squads": {
@@ -3196,6 +3314,7 @@
     },
     "119": {
       "player_id": 119,
+      "ign": "limpseal",
       "username": "limpseal",
       "modes": {
         "bedwars_squads": {
@@ -3223,6 +3342,7 @@
     },
     "120": {
       "player_id": 120,
+      "ign": "exstr3mk1775",
       "username": "exstr3mk1775",
       "modes": {
         "bedwars_squads": {
@@ -3250,6 +3370,7 @@
     },
     "121": {
       "player_id": 121,
+      "ign": "mel.network",
       "username": "mel.network",
       "modes": {
         "bedwars_squads": {
@@ -3277,6 +3398,7 @@
     },
     "122": {
       "player_id": 122,
+      "ign": "talkd",
       "username": "talkd",
       "modes": {
         "bedwars_squads": {
@@ -3304,6 +3426,7 @@
     },
     "123": {
       "player_id": 123,
+      "ign": "simplydued",
       "username": "simplydued",
       "modes": {
         "bedwars_squads": {
@@ -3331,6 +3454,7 @@
     },
     "124": {
       "player_id": 124,
+      "ign": "zvw",
       "username": "zvw",
       "modes": {
         "bedwars_squads": {
@@ -3358,6 +3482,7 @@
     },
     "125": {
       "player_id": 125,
+      "ign": "popularized",
       "username": "popularized",
       "modes": {
         "bedwars_squads": {
@@ -3385,6 +3510,7 @@
     },
     "126": {
       "player_id": 126,
+      "ign": "midfighting",
       "username": "midfighting",
       "modes": {
         "bedwars_squads": {
@@ -3412,6 +3538,7 @@
     },
     "127": {
       "player_id": 127,
+      "ign": "bob0388",
       "username": "bob0388",
       "modes": {
         "bedwars_squads": {
@@ -3439,6 +3566,7 @@
     },
     "128": {
       "player_id": 128,
+      "ign": "baysonic123",
       "username": "baysonic123",
       "modes": {
         "bedwars_squads": {
@@ -3466,6 +3594,7 @@
     },
     "129": {
       "player_id": 129,
+      "ign": "FuturNo0b302",
       "username": "FuturNo0b302",
       "modes": {
         "bedwars_squads": {
@@ -3493,6 +3622,7 @@
     },
     "130": {
       "player_id": 130,
+      "ign": "nechno",
       "username": "nechno",
       "modes": {
         "bedwars_squads": {
@@ -3520,6 +3650,7 @@
     },
     "131": {
       "player_id": 131,
+      "ign": "y3ul",
       "username": "y3ul",
       "modes": {
         "bedwars_squads": {
@@ -3547,6 +3678,7 @@
     },
     "132": {
       "player_id": 132,
+      "ign": "lfdgdlrg",
       "username": "lfdgdlrg",
       "modes": {
         "bedwars_squads": {
@@ -3574,6 +3706,7 @@
     },
     "133": {
       "player_id": 133,
+      "ign": "z3bv",
       "username": "z3bv",
       "modes": {
         "bedwars_squads": {
@@ -3601,6 +3734,7 @@
     },
     "134": {
       "player_id": 134,
+      "ign": "itsa_monkey256",
       "username": "itsa_monkey256",
       "modes": {
         "bedwars_squads": {
@@ -3628,6 +3762,7 @@
     },
     "135": {
       "player_id": 135,
+      "ign": "rice9036",
       "username": "rice9036",
       "modes": {
         "bedwars_squads": {
@@ -3655,6 +3790,7 @@
     },
     "136": {
       "player_id": 136,
+      "ign": "samplechip",
       "username": "samplechip",
       "modes": {
         "bedwars_squads": {
@@ -3682,6 +3818,7 @@
     },
     "137": {
       "player_id": 137,
+      "ign": "pixonkys",
       "username": "pixonkys",
       "modes": {
         "bedwars_squads": {
@@ -3709,6 +3846,7 @@
     },
     "138": {
       "player_id": 138,
+      "ign": "jibrael2009",
       "username": "jibrael2009",
       "modes": {
         "bedwars_squads": {
@@ -3736,6 +3874,7 @@
     },
     "139": {
       "player_id": 139,
+      "ign": "wizz6051",
       "username": "wizz6051",
       "modes": {
         "bedwars_squads": {
@@ -3763,6 +3902,7 @@
     },
     "140": {
       "player_id": 140,
+      "ign": "dd2z",
       "username": "dd2z",
       "modes": {
         "bedwars_squads": {
@@ -3790,6 +3930,7 @@
     },
     "141": {
       "player_id": 141,
+      "ign": "_unodeuno_",
       "username": "_unodeuno_",
       "modes": {
         "bedwars_squads": {
@@ -3817,6 +3958,7 @@
     },
     "142": {
       "player_id": 142,
+      "ign": "715260283",
       "username": "715260283",
       "modes": {
         "bedwars_squads": {
@@ -3844,6 +3986,7 @@
     },
     "143": {
       "player_id": 143,
+      "ign": "pzci",
       "username": "pzci",
       "modes": {
         "bedwars_squads": {
@@ -3871,6 +4014,7 @@
     },
     "144": {
       "player_id": 144,
+      "ign": "ljqf",
       "username": "ljqf",
       "modes": {
         "bedwars_squads": {
@@ -3898,6 +4042,7 @@
     },
     "145": {
       "player_id": 145,
+      "ign": "yqsino",
       "username": "yqsino",
       "modes": {
         "bedwars_squads": {
@@ -3925,6 +4070,7 @@
     },
     "146": {
       "player_id": 146,
+      "ign": "vqiivx",
       "username": "vqiivx",
       "modes": {
         "bedwars_squads": {
@@ -3952,6 +4098,7 @@
     },
     "147": {
       "player_id": 147,
+      "ign": "macromolecule",
       "username": "macromolecule",
       "modes": {
         "bedwars_squads": {
@@ -3979,6 +4126,7 @@
     },
     "148": {
       "player_id": 148,
+      "ign": "bowen1232._07899",
       "username": "bowen1232._07899",
       "modes": {
         "bedwars_squads": {
@@ -4006,6 +4154,7 @@
     },
     "149": {
       "player_id": 149,
+      "ign": "juvke",
       "username": "juvke",
       "modes": {
         "bedwars_squads": {
@@ -4033,6 +4182,7 @@
     },
     "150": {
       "player_id": 150,
+      "ign": "lenaaaag59",
       "username": "lenaaaag59",
       "modes": {
         "bedwars_squads": {
@@ -4060,6 +4210,7 @@
     },
     "151": {
       "player_id": 151,
+      "ign": "itslollopvp",
       "username": "itslollopvp",
       "modes": {
         "bedwars_squads": {
@@ -4087,6 +4238,7 @@
     },
     "152": {
       "player_id": 152,
+      "ign": "klowzyx",
       "username": "klowzyx",
       "modes": {
         "bedwars_squads": {
@@ -4114,6 +4266,7 @@
     },
     "153": {
       "player_id": 153,
+      "ign": "iizfi",
       "username": "iizfi",
       "modes": {
         "bedwars_squads": {
@@ -4141,6 +4294,7 @@
     },
     "154": {
       "player_id": 154,
+      "ign": "dvwnsaccount",
       "username": "dvwnsaccount",
       "modes": {
         "bedwars_squads": {
@@ -4168,6 +4322,7 @@
     },
     "155": {
       "player_id": 155,
+      "ign": "celestial_920r",
       "username": "celestial_920r",
       "modes": {
         "bedwars_squads": {
@@ -4195,6 +4350,7 @@
     },
     "156": {
       "player_id": 156,
+      "ign": "ayush5503m",
       "username": "ayush5503m",
       "modes": {
         "bedwars_squads": {
@@ -4222,6 +4378,7 @@
     },
     "157": {
       "player_id": 157,
+      "ign": "nxze7",
       "username": "nxze7",
       "modes": {
         "bedwars_squads": {
@@ -4249,6 +4406,7 @@
     },
     "158": {
       "player_id": 158,
+      "ign": "pistanthrophobiaisle",
       "username": "pistanthrophobiaisle",
       "modes": {
         "bedwars_squads": {
@@ -4276,6 +4434,7 @@
     },
     "159": {
       "player_id": 159,
+      "ign": "zRqbin",
       "username": "zRqbin",
       "modes": {
         "bedwars_squads": {
@@ -4303,6 +4462,7 @@
     },
     "160": {
       "player_id": 160,
+      "ign": "foztic",
       "username": "foztic",
       "modes": {
         "bedwars_squads": {
@@ -4330,6 +4490,7 @@
     },
     "161": {
       "player_id": 161,
+      "ign": "mwy0001",
       "username": "mwy0001",
       "modes": {
         "bedwars_squads": {
@@ -4357,6 +4518,7 @@
     },
     "162": {
       "player_id": 162,
+      "ign": "dqnger",
       "username": "dqnger",
       "modes": {
         "bedwars_squads": {
@@ -4384,6 +4546,7 @@
     },
     "163": {
       "player_id": 163,
+      "ign": "saksham22shh_31681",
       "username": "saksham22shh_31681",
       "modes": {
         "bedwars_squads": {
@@ -4411,6 +4574,7 @@
     },
     "164": {
       "player_id": 164,
+      "ign": "rvcls",
       "username": "rvcls",
       "modes": {
         "bedwars_squads": {
@@ -4438,6 +4602,7 @@
     },
     "165": {
       "player_id": 165,
+      "ign": "douvettt_83389",
       "username": "douvettt_83389",
       "modes": {
         "bedwars_squads": {
@@ -4465,6 +4630,7 @@
     },
     "166": {
       "player_id": 166,
+      "ign": "lamqn",
       "username": "lamqn",
       "modes": {
         "bedwars_squads": {
@@ -4492,6 +4658,7 @@
     },
     "167": {
       "player_id": 167,
+      "ign": "thenoiseguy",
       "username": "thenoiseguy",
       "modes": {
         "bedwars_squads": {
@@ -4519,6 +4686,7 @@
     },
     "168": {
       "player_id": 168,
+      "ign": "morsdnc",
       "username": "morsdnc",
       "modes": {
         "bedwars_squads": {
@@ -4546,6 +4714,7 @@
     },
     "169": {
       "player_id": 169,
+      "ign": "_tahsin1_",
       "username": "_tahsin1_",
       "modes": {
         "bedwars_squads": {
@@ -4573,6 +4742,7 @@
     },
     "170": {
       "player_id": 170,
+      "ign": "jvnio",
       "username": "jvnio",
       "modes": {
         "bedwars_squads": {
@@ -4600,6 +4770,7 @@
     },
     "171": {
       "player_id": 171,
+      "ign": "maveai",
       "username": "maveai",
       "modes": {
         "bedwars_squads": {
@@ -4627,6 +4798,7 @@
     },
     "172": {
       "player_id": 172,
+      "ign": "l000kr",
       "username": "l000kr",
       "modes": {
         "bedwars_squads": {
@@ -4654,6 +4826,7 @@
     },
     "173": {
       "player_id": 173,
+      "ign": "rehmqan",
       "username": "rehmqan",
       "modes": {
         "bedwars_squads": {
@@ -4681,6 +4854,7 @@
     },
     "174": {
       "player_id": 174,
+      "ign": "xcosmictiger",
       "username": "xcosmictiger",
       "modes": {
         "bedwars_squads": {
@@ -4708,6 +4882,7 @@
     },
     "175": {
       "player_id": 175,
+      "ign": "xairmge",
       "username": "xairmge",
       "modes": {
         "bedwars_squads": {
@@ -4735,6 +4910,7 @@
     },
     "176": {
       "player_id": 176,
+      "ign": "nqgaboy123",
       "username": "nqgaboy123",
       "modes": {
         "bedwars_squads": {
@@ -4762,6 +4938,7 @@
     },
     "177": {
       "player_id": 177,
+      "ign": "iiiaiqzen",
       "username": "iiiaiqzen",
       "modes": {
         "bedwars_squads": {
@@ -4789,6 +4966,7 @@
     },
     "178": {
       "player_id": 178,
+      "ign": "viruzima6242",
       "username": "viruzima6242",
       "modes": {
         "bedwars_squads": {
@@ -4816,6 +4994,7 @@
     },
     "179": {
       "player_id": 179,
+      "ign": "xazertyy",
       "username": "xazertyy",
       "modes": {
         "bedwars_squads": {
@@ -4843,6 +5022,7 @@
     },
     "180": {
       "player_id": 180,
+      "ign": "noyanemre",
       "username": "noyanemre",
       "modes": {
         "bedwars_squads": {
@@ -4870,6 +5050,7 @@
     },
     "181": {
       "player_id": 181,
+      "ign": "justxjeyy",
       "username": "justxjeyy",
       "modes": {
         "bedwars_squads": {
@@ -4897,6 +5078,7 @@
     },
     "182": {
       "player_id": 182,
+      "ign": "bnyyxx_",
       "username": "bnyyxx_",
       "modes": {
         "bedwars_squads": {
@@ -4924,6 +5106,7 @@
     },
     "183": {
       "player_id": 183,
+      "ign": "qlivx",
       "username": "qlivx",
       "modes": {
         "bedwars_squads": {
@@ -4951,6 +5134,7 @@
     },
     "184": {
       "player_id": 184,
+      "ign": "zensayxx2",
       "username": "zensayxx2",
       "modes": {
         "bedwars_squads": {
@@ -4978,6 +5162,7 @@
     },
     "185": {
       "player_id": 185,
+      "ign": "vvvvvvvvvvvvvv1241",
       "username": "vvvvvvvvvvvvvv1241",
       "modes": {
         "bedwars_squads": {
@@ -5005,6 +5190,7 @@
     },
     "186": {
       "player_id": 186,
+      "ign": "c7ez",
       "username": "c7ez",
       "modes": {
         "bedwars_squads": {
@@ -5032,6 +5218,7 @@
     },
     "187": {
       "player_id": 187,
+      "ign": "grxfics_",
       "username": "grxfics_",
       "modes": {
         "bedwars_squads": {
@@ -5059,6 +5246,7 @@
     },
     "188": {
       "player_id": 188,
+      "ign": "divyansh0895",
       "username": "divyansh0895",
       "modes": {
         "bedwars_squads": {
@@ -5086,6 +5274,7 @@
     },
     "189": {
       "player_id": 189,
+      "ign": "_zz2laa",
       "username": "_zz2laa",
       "modes": {
         "bedwars_squads": {
@@ -5113,6 +5302,7 @@
     },
     "190": {
       "player_id": 190,
+      "ign": "kingofuchiha726",
       "username": "kingofuchiha726",
       "modes": {
         "bedwars_squads": {
@@ -5140,6 +5330,7 @@
     },
     "191": {
       "player_id": 191,
+      "ign": "cats5437",
       "username": "cats5437",
       "modes": {
         "bedwars_squads": {
@@ -5167,6 +5358,7 @@
     },
     "192": {
       "player_id": 192,
+      "ign": "zlqnarr",
       "username": "zlqnarr",
       "modes": {
         "bedwars_squads": {
@@ -5194,6 +5386,7 @@
     },
     "193": {
       "player_id": 193,
+      "ign": "oyvah",
       "username": "oyvah",
       "modes": {
         "bedwars_squads": {
@@ -5221,6 +5414,7 @@
     },
     "194": {
       "player_id": 194,
+      "ign": "obyrns",
       "username": "obyrns",
       "modes": {
         "bedwars_squads": {
@@ -5248,6 +5442,7 @@
     },
     "195": {
       "player_id": 195,
+      "ign": "Prejudice",
       "username": "Prejudice",
       "modes": {
         "bedwars_squads": {
@@ -5275,6 +5470,7 @@
     },
     "196": {
       "player_id": 196,
+      "ign": "w7rxd",
       "username": "w7rxd",
       "modes": {
         "bedwars_squads": {
@@ -5302,6 +5498,7 @@
     },
     "197": {
       "player_id": 197,
+      "ign": "itzveer357",
       "username": "itzveer357",
       "modes": {
         "bedwars_squads": {
@@ -5329,6 +5526,7 @@
     },
     "198": {
       "player_id": 198,
+      "ign": "marooonism",
       "username": "marooonism",
       "modes": {
         "bedwars_squads": {
@@ -5356,6 +5554,7 @@
     },
     "199": {
       "player_id": 199,
+      "ign": "5ivebtcs",
       "username": "5ivebtcs",
       "modes": {
         "bedwars_squads": {
@@ -5383,6 +5582,7 @@
     },
     "200": {
       "player_id": 200,
+      "ign": "hclmtn",
       "username": "hclmtn",
       "modes": {
         "bedwars_squads": {
@@ -5410,6 +5610,7 @@
     },
     "201": {
       "player_id": 201,
+      "ign": "qryvax",
       "username": "qryvax",
       "modes": {
         "bedwars_squads": {
@@ -5437,6 +5638,7 @@
     },
     "202": {
       "player_id": 202,
+      "ign": "adarsha194gaming",
       "username": "adarsha194gaming",
       "modes": {
         "bedwars_squads": {
@@ -5464,6 +5666,7 @@
     },
     "203": {
       "player_id": 203,
+      "ign": "csesc",
       "username": "csesc",
       "modes": {
         "bedwars_squads": {
@@ -5491,6 +5694,7 @@
     },
     "204": {
       "player_id": 204,
+      "ign": "chromeheartspants",
       "username": "chromeheartspants",
       "modes": {
         "bedwars_squads": {
@@ -5518,6 +5722,7 @@
     },
     "205": {
       "player_id": 205,
+      "ign": "sjfgt",
       "username": "sjfgt",
       "modes": {
         "bedwars_squads": {
@@ -5545,6 +5750,7 @@
     },
     "206": {
       "player_id": 206,
+      "ign": "hb8031",
       "username": "hb8031",
       "modes": {
         "bedwars_squads": {
@@ -5572,6 +5778,7 @@
     },
     "207": {
       "player_id": 207,
+      "ign": "jvkumi",
       "username": "jvkumi",
       "modes": {
         "bedwars_squads": {
@@ -5599,6 +5806,7 @@
     },
     "208": {
       "player_id": 208,
+      "ign": "takerisks24z",
       "username": "takerisks24z",
       "modes": {
         "bedwars_squads": {
@@ -5626,6 +5834,7 @@
     },
     "209": {
       "player_id": 209,
+      "ign": "pndxoxo",
       "username": "pndxoxo",
       "modes": {
         "bedwars_squads": {
@@ -5653,6 +5862,7 @@
     },
     "210": {
       "player_id": 210,
+      "ign": "greentiredeyes",
       "username": "greentiredeyes",
       "modes": {
         "bedwars_squads": {
@@ -5680,6 +5890,7 @@
     },
     "211": {
       "player_id": 211,
+      "ign": ".regretful__",
       "username": ".regretful__",
       "modes": {
         "bedwars_squads": {
@@ -5707,6 +5918,7 @@
     },
     "212": {
       "player_id": 212,
+      "ign": "study_ishelps_us.grow",
       "username": "study_ishelps_us.grow",
       "modes": {
         "bedwars_squads": {
@@ -5734,6 +5946,7 @@
     },
     "213": {
       "player_id": 213,
+      "ign": "hqejzs",
       "username": "hqejzs",
       "modes": {
         "bedwars_squads": {
@@ -5761,6 +5974,7 @@
     },
     "214": {
       "player_id": 214,
+      "ign": "4ous3",
       "username": "4ous3",
       "modes": {
         "bedwars_squads": {

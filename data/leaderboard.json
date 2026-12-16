@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T14:47:36.833864+00:00",
+  "generated_at": "2026-12-16T11:45:53.068367+00:00",
   "summary": {
     "registered_players": 214,
     "ranked_players": 0,
@@ -12,6 +12,7 @@
       {
         "rank": 1,
         "player_id": 57,
+        "ign": "xdqstyw",
         "username": "xdqstyw",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -37,6 +38,7 @@
       {
         "rank": 2,
         "player_id": 126,
+        "ign": "midfighting",
         "username": "midfighting",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -62,6 +64,7 @@
       {
         "rank": 3,
         "player_id": 70,
+        "ign": "qop.y",
         "username": "qop.y",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -87,6 +90,7 @@
       {
         "rank": 4,
         "player_id": 69,
+        "ign": "0bserval",
         "username": "0bserval",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -112,6 +116,7 @@
       {
         "rank": 5,
         "player_id": 77,
+        "ign": "comboeywa",
         "username": "comboeywa",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -137,6 +142,7 @@
       {
         "rank": 6,
         "player_id": 74,
+        "ign": "bqriis",
         "username": "bqriis",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -162,6 +168,7 @@
       {
         "rank": 7,
         "player_id": 30,
+        "ign": "ayumu_1936",
         "username": "ayumu_1936",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -187,6 +194,7 @@
       {
         "rank": 8,
         "player_id": 12,
+        "ign": "zdvwn",
         "username": "zdvwn",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -212,6 +220,7 @@
       {
         "rank": 9,
         "player_id": 64,
+        "ign": "q6hx",
         "username": "q6hx",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -237,6 +246,7 @@
       {
         "rank": 10,
         "player_id": 67,
+        "ign": "iamxenqrl",
         "username": "iamxenqrl",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -262,6 +272,7 @@
       {
         "rank": 11,
         "player_id": 93,
+        "ign": "sobr131",
         "username": "sobr131",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -287,6 +298,7 @@
       {
         "rank": 12,
         "player_id": 34,
+        "ign": "yo_kemii",
         "username": "yo_kemii",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -312,6 +324,7 @@
       {
         "rank": 13,
         "player_id": 26,
+        "ign": "kallen79",
         "username": "kallen79",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -337,6 +350,7 @@
       {
         "rank": 14,
         "player_id": 117,
+        "ign": "katsukira1",
         "username": "katsukira1",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -362,6 +376,7 @@
       {
         "rank": 15,
         "player_id": 59,
+        "ign": "iska2iska",
         "username": "iska2iska",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -387,6 +402,7 @@
       {
         "rank": 16,
         "player_id": 7,
+        "ign": "nokqrii",
         "username": "nokqrii",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -412,6 +428,7 @@
       {
         "rank": 17,
         "player_id": 8,
+        "ign": "favistic",
         "username": "favistic",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -437,6 +454,7 @@
       {
         "rank": 18,
         "player_id": 131,
+        "ign": "y3ul",
         "username": "y3ul",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -462,6 +480,7 @@
       {
         "rank": 19,
         "player_id": 5,
+        "ign": "zdvwn",
         "username": "zdvwn",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -487,6 +506,7 @@
       {
         "rank": 20,
         "player_id": 85,
+        "ign": "_hqsk_",
         "username": "_hqsk_",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -512,6 +532,7 @@
       {
         "rank": 21,
         "player_id": 103,
+        "ign": "elektr1xxx",
         "username": "elektr1xxx",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -537,6 +558,7 @@
       {
         "rank": 22,
         "player_id": 10,
+        "ign": "4ceiii_",
         "username": "4ceiii_",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -562,6 +584,7 @@
       {
         "rank": 23,
         "player_id": 56,
+        "ign": "alex627738",
         "username": "alex627738",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -587,6 +610,7 @@
       {
         "rank": 24,
         "player_id": 9,
+        "ign": "KeLLyy1677",
         "username": "KeLLyy1677",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -612,6 +636,7 @@
       {
         "rank": 25,
         "player_id": 143,
+        "ign": "pzci",
         "username": "pzci",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -637,6 +662,7 @@
       {
         "rank": 26,
         "player_id": 187,
+        "ign": "grxfics_",
         "username": "grxfics_",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -662,6 +688,7 @@
       {
         "rank": 27,
         "player_id": 21,
+        "ign": "Just 8 cps",
         "username": "Just 8 cps",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -687,6 +714,7 @@
       {
         "rank": 28,
         "player_id": 182,
+        "ign": "bnyyxx_",
         "username": "bnyyxx_",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -712,6 +740,7 @@
       {
         "rank": 29,
         "player_id": 102,
+        "ign": "ta0h",
         "username": "ta0h",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -737,6 +766,7 @@
       {
         "rank": 30,
         "player_id": 195,
+        "ign": "Prejudice",
         "username": "Prejudice",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -762,6 +792,7 @@
       {
         "rank": 31,
         "player_id": 110,
+        "ign": "crstbel",
         "username": "crstbel",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -787,6 +818,7 @@
       {
         "rank": 32,
         "player_id": 73,
+        "ign": "qslemgamez",
         "username": "qslemgamez",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -812,6 +844,7 @@
       {
         "rank": 33,
         "player_id": 2,
+        "ign": "iDvsk",
         "username": "iDvsk",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -837,6 +870,7 @@
       {
         "rank": 34,
         "player_id": 3,
+        "ign": "ashyo",
         "username": "ashyo",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -862,6 +896,7 @@
       {
         "rank": 35,
         "player_id": 14,
+        "ign": "kdrmi",
         "username": "kdrmi",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -887,6 +922,7 @@
       {
         "rank": 36,
         "player_id": 42,
+        "ign": "pinwall",
         "username": "pinwall",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -912,6 +948,7 @@
       {
         "rank": 37,
         "player_id": 87,
+        "ign": "h0nri",
         "username": "h0nri",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -937,6 +974,7 @@
       {
         "rank": 38,
         "player_id": 36,
+        "ign": "vWxndrq",
         "username": "vWxndrq",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -962,6 +1000,7 @@
       {
         "rank": 39,
         "player_id": 16,
+        "ign": "slcyer_",
         "username": "slcyer_",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -987,6 +1026,7 @@
       {
         "rank": 40,
         "player_id": 32,
+        "ign": "reuiin",
         "username": "reuiin",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1012,6 +1052,7 @@
       {
         "rank": 41,
         "player_id": 54,
+        "ign": "doneaccount",
         "username": "doneaccount",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1037,6 +1078,7 @@
       {
         "rank": 42,
         "player_id": 169,
+        "ign": "_tahsin1_",
         "username": "_tahsin1_",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1062,6 +1104,7 @@
       {
         "rank": 43,
         "player_id": 20,
+        "ign": "TipDuy3010",
         "username": "TipDuy3010",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1087,6 +1130,7 @@
       {
         "rank": 44,
         "player_id": 23,
+        "ign": "tonyisher",
         "username": "tonyisher",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1112,6 +1156,7 @@
       {
         "rank": 45,
         "player_id": 19,
+        "ign": "Gren9495",
         "username": "Gren9495",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1137,6 +1182,7 @@
       {
         "rank": 46,
         "player_id": 63,
+        "ign": "cxcx7",
         "username": "cxcx7",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1162,6 +1208,7 @@
       {
         "rank": 47,
         "player_id": 179,
+        "ign": "xazertyy",
         "username": "xazertyy",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1187,6 +1234,7 @@
       {
         "rank": 48,
         "player_id": 147,
+        "ign": "macromolecule",
         "username": "macromolecule",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1212,6 +1260,7 @@
       {
         "rank": 49,
         "player_id": 98,
+        "ign": "sdsfdsfsg",
         "username": "sdsfdsfsg",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1237,6 +1286,7 @@
       {
         "rank": 50,
         "player_id": 168,
+        "ign": "morsdnc",
         "username": "morsdnc",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1262,6 +1312,7 @@
       {
         "rank": 51,
         "player_id": 68,
+        "ign": "Shcdzx",
         "username": "Shcdzx",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1287,6 +1338,7 @@
       {
         "rank": 52,
         "player_id": 79,
+        "ign": "corlayy",
         "username": "corlayy",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1312,6 +1364,7 @@
       {
         "rank": 53,
         "player_id": 27,
+        "ign": "xwqissbedwars",
         "username": "xwqissbedwars",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1337,6 +1390,7 @@
       {
         "rank": 54,
         "player_id": 160,
+        "ign": "foztic",
         "username": "foztic",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1362,6 +1416,7 @@
       {
         "rank": 55,
         "player_id": 96,
+        "ign": "heftier",
         "username": "heftier",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1387,6 +1442,7 @@
       {
         "rank": 56,
         "player_id": 71,
+        "ign": "chydrate",
         "username": "chydrate",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1412,6 +1468,7 @@
       {
         "rank": 57,
         "player_id": 88,
+        "ign": "hiverbw",
         "username": "hiverbw",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1437,6 +1494,7 @@
       {
         "rank": 58,
         "player_id": 100,
+        "ign": "snoopieidoit",
         "username": "snoopieidoit",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1462,6 +1520,7 @@
       {
         "rank": 59,
         "player_id": 115,
+        "ign": "imwithbooly",
         "username": "imwithbooly",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1487,6 +1546,7 @@
       {
         "rank": 60,
         "player_id": 159,
+        "ign": "zRqbin",
         "username": "zRqbin",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1512,6 +1572,7 @@
       {
         "rank": 61,
         "player_id": 15,
+        "ign": "shockingeye",
         "username": "shockingeye",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1537,6 +1598,7 @@
       {
         "rank": 62,
         "player_id": 13,
+        "ign": "shulzshura",
         "username": "shulzshura",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1562,6 +1624,7 @@
       {
         "rank": 63,
         "player_id": 101,
+        "ign": "vernonsemperviret",
         "username": "vernonsemperviret",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1587,6 +1650,7 @@
       {
         "rank": 64,
         "player_id": 11,
+        "ign": "iicxo",
         "username": "iicxo",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1612,6 +1676,7 @@
       {
         "rank": 65,
         "player_id": 140,
+        "ign": "dd2z",
         "username": "dd2z",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1637,6 +1702,7 @@
       {
         "rank": 66,
         "player_id": 38,
+        "ign": "1z0q",
         "username": "1z0q",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1662,6 +1728,7 @@
       {
         "rank": 67,
         "player_id": 124,
+        "ign": "zvw",
         "username": "zvw",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1687,6 +1754,7 @@
       {
         "rank": 68,
         "player_id": 133,
+        "ign": "z3bv",
         "username": "z3bv",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1712,6 +1780,7 @@
       {
         "rank": 69,
         "player_id": 44,
+        "ign": "yzkb",
         "username": "yzkb",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1737,6 +1806,7 @@
       {
         "rank": 70,
         "player_id": 123,
+        "ign": "simplydued",
         "username": "simplydued",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1762,6 +1832,7 @@
       {
         "rank": 71,
         "player_id": 127,
+        "ign": "bob0388",
         "username": "bob0388",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1787,6 +1858,7 @@
       {
         "rank": 72,
         "player_id": 18,
+        "ign": "xqhrl",
         "username": "xqhrl",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1812,6 +1884,7 @@
       {
         "rank": 73,
         "player_id": 75,
+        "ign": "earningosprey89",
         "username": "earningosprey89",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1837,6 +1910,7 @@
       {
         "rank": 74,
         "player_id": 149,
+        "ign": "juvke",
         "username": "juvke",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1862,6 +1936,7 @@
       {
         "rank": 75,
         "player_id": 39,
+        "ign": "zj0d.",
         "username": "zj0d.",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1887,6 +1962,7 @@
       {
         "rank": 76,
         "player_id": 90,
+        "ign": "hqmstxr",
         "username": "hqmstxr",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1912,6 +1988,7 @@
       {
         "rank": 77,
         "player_id": 122,
+        "ign": "talkd",
         "username": "talkd",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1937,6 +2014,7 @@
       {
         "rank": 78,
         "player_id": 46,
+        "ign": "kna.08",
         "username": "kna.08",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1962,6 +2040,7 @@
       {
         "rank": 79,
         "player_id": 137,
+        "ign": "pixonkys",
         "username": "pixonkys",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -1987,6 +2066,7 @@
       {
         "rank": 80,
         "player_id": 28,
+        "ign": "srml.",
         "username": "srml.",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2012,6 +2092,7 @@
       {
         "rank": 81,
         "player_id": 142,
+        "ign": "715260283",
         "username": "715260283",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2037,6 +2118,7 @@
       {
         "rank": 82,
         "player_id": 184,
+        "ign": "zensayxx2",
         "username": "zensayxx2",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2062,6 +2144,7 @@
       {
         "rank": 83,
         "player_id": 4,
+        "ign": "pointedfish",
         "username": "pointedfish",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2087,6 +2170,7 @@
       {
         "rank": 84,
         "player_id": 119,
+        "ign": "limpseal",
         "username": "limpseal",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2112,6 +2196,7 @@
       {
         "rank": 85,
         "player_id": 48,
+        "ign": "sy3f0x",
         "username": "sy3f0x",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2137,6 +2222,7 @@
       {
         "rank": 86,
         "player_id": 17,
+        "ign": "sushantfx_",
         "username": "sushantfx_",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2162,6 +2248,7 @@
       {
         "rank": 87,
         "player_id": 105,
+        "ign": "hardtobed",
         "username": "hardtobed",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2187,6 +2274,7 @@
       {
         "rank": 88,
         "player_id": 158,
+        "ign": "pistanthrophobiaisle",
         "username": "pistanthrophobiaisle",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2212,6 +2300,7 @@
       {
         "rank": 89,
         "player_id": 108,
+        "ign": "Altair Ranked#9393",
         "username": "Altair Ranked#9393",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2237,6 +2326,7 @@
       {
         "rank": 90,
         "player_id": 37,
+        "ign": "gumball01",
         "username": "gumball01",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2262,6 +2352,7 @@
       {
         "rank": 91,
         "player_id": 33,
+        "ign": "hives dj",
         "username": "hives dj",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2287,6 +2378,7 @@
       {
         "rank": 92,
         "player_id": 162,
+        "ign": "dqnger",
         "username": "dqnger",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2312,6 +2404,7 @@
       {
         "rank": 93,
         "player_id": 25,
+        "ign": "blakeajatlee",
         "username": "blakeajatlee",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2337,6 +2430,7 @@
       {
         "rank": 94,
         "player_id": 129,
+        "ign": "FuturNo0b302",
         "username": "FuturNo0b302",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2362,6 +2456,7 @@
       {
         "rank": 95,
         "player_id": 43,
+        "ign": "forensicleaf.",
         "username": "forensicleaf.",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2387,6 +2482,7 @@
       {
         "rank": 96,
         "player_id": 111,
+        "ign": "mosrax.",
         "username": "mosrax.",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2412,6 +2508,7 @@
       {
         "rank": 97,
         "player_id": 135,
+        "ign": "rice9036",
         "username": "rice9036",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2437,6 +2534,7 @@
       {
         "rank": 98,
         "player_id": 84,
+        "ign": "loriblackpro37",
         "username": "loriblackpro37",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2462,6 +2560,7 @@
       {
         "rank": 99,
         "player_id": 86,
+        "ign": "rynpxwer",
         "username": "rynpxwer",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2487,6 +2586,7 @@
       {
         "rank": 100,
         "player_id": 65,
+        "ign": "ifeq1",
         "username": "ifeq1",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2512,6 +2612,7 @@
       {
         "rank": 101,
         "player_id": 112,
+        "ign": "sxtf1",
         "username": "sxtf1",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2537,6 +2638,7 @@
       {
         "rank": 102,
         "player_id": 153,
+        "ign": "iizfi",
         "username": "iizfi",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2562,6 +2664,7 @@
       {
         "rank": 103,
         "player_id": 155,
+        "ign": "celestial_920r",
         "username": "celestial_920r",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2587,6 +2690,7 @@
       {
         "rank": 104,
         "player_id": 170,
+        "ign": "jvnio",
         "username": "jvnio",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2612,6 +2716,7 @@
       {
         "rank": 105,
         "player_id": 196,
+        "ign": "w7rxd",
         "username": "w7rxd",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2637,6 +2742,7 @@
       {
         "rank": 106,
         "player_id": 6,
+        "ign": "hxrbcorgix",
         "username": "hxrbcorgix",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2662,6 +2768,7 @@
       {
         "rank": 107,
         "player_id": 29,
+        "ign": "joni9112.",
         "username": "joni9112.",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2687,6 +2794,7 @@
       {
         "rank": 108,
         "player_id": 50,
+        "ign": "meganfoxlvr",
         "username": "meganfoxlvr",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2712,6 +2820,7 @@
       {
         "rank": 109,
         "player_id": 52,
+        "ign": "hollup",
         "username": "hollup",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2737,6 +2846,7 @@
       {
         "rank": 110,
         "player_id": 61,
+        "ign": "xwro",
         "username": "xwro",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2762,6 +2872,7 @@
       {
         "rank": 111,
         "player_id": 91,
+        "ign": "frann037",
         "username": "frann037",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2787,6 +2898,7 @@
       {
         "rank": 112,
         "player_id": 94,
+        "ign": "7eezeee",
         "username": "7eezeee",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2812,6 +2924,7 @@
       {
         "rank": 113,
         "player_id": 106,
+        "ign": "qwamz_",
         "username": "qwamz_",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2837,6 +2950,7 @@
       {
         "rank": 114,
         "player_id": 116,
+        "ign": "teazo",
         "username": "teazo",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2862,6 +2976,7 @@
       {
         "rank": 115,
         "player_id": 139,
+        "ign": "wizz6051",
         "username": "wizz6051",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2887,6 +3002,7 @@
       {
         "rank": 116,
         "player_id": 145,
+        "ign": "yqsino",
         "username": "yqsino",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2912,6 +3028,7 @@
       {
         "rank": 117,
         "player_id": 189,
+        "ign": "_zz2laa",
         "username": "_zz2laa",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2937,6 +3054,7 @@
       {
         "rank": 118,
         "player_id": 204,
+        "ign": "chromeheartspants",
         "username": "chromeheartspants",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2962,6 +3080,7 @@
       {
         "rank": 119,
         "player_id": 31,
+        "ign": "mimi.toast",
         "username": "mimi.toast",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -2987,6 +3106,7 @@
       {
         "rank": 120,
         "player_id": 49,
+        "ign": "xqualxii",
         "username": "xqualxii",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3012,6 +3132,7 @@
       {
         "rank": 121,
         "player_id": 53,
+        "ign": "beforehours",
         "username": "beforehours",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3037,6 +3158,7 @@
       {
         "rank": 122,
         "player_id": 76,
+        "ign": "zxrlon",
         "username": "zxrlon",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3062,6 +3184,7 @@
       {
         "rank": 123,
         "player_id": 81,
+        "ign": "v1wiq",
         "username": "v1wiq",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3087,6 +3210,7 @@
       {
         "rank": 124,
         "player_id": 92,
+        "ign": "eutop1",
         "username": "eutop1",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3112,6 +3236,7 @@
       {
         "rank": 125,
         "player_id": 95,
+        "ign": "eros_07.",
         "username": "eros_07.",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3137,6 +3262,7 @@
       {
         "rank": 126,
         "player_id": 97,
+        "ign": ".jimmy3",
         "username": ".jimmy3",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3162,6 +3288,7 @@
       {
         "rank": 127,
         "player_id": 107,
+        "ign": "ihatestyrofoam",
         "username": "ihatestyrofoam",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3187,6 +3314,7 @@
       {
         "rank": 128,
         "player_id": 113,
+        "ign": "snogawd",
         "username": "snogawd",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3212,6 +3340,7 @@
       {
         "rank": 129,
         "player_id": 114,
+        "ign": "smxa",
         "username": "smxa",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3237,6 +3366,7 @@
       {
         "rank": 130,
         "player_id": 125,
+        "ign": "popularized",
         "username": "popularized",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3262,6 +3392,7 @@
       {
         "rank": 131,
         "player_id": 128,
+        "ign": "baysonic123",
         "username": "baysonic123",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3287,6 +3418,7 @@
       {
         "rank": 132,
         "player_id": 132,
+        "ign": "lfdgdlrg",
         "username": "lfdgdlrg",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3312,6 +3444,7 @@
       {
         "rank": 133,
         "player_id": 134,
+        "ign": "itsa_monkey256",
         "username": "itsa_monkey256",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3337,6 +3470,7 @@
       {
         "rank": 134,
         "player_id": 136,
+        "ign": "samplechip",
         "username": "samplechip",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3362,6 +3496,7 @@
       {
         "rank": 135,
         "player_id": 144,
+        "ign": "ljqf",
         "username": "ljqf",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3387,6 +3522,7 @@
       {
         "rank": 136,
         "player_id": 154,
+        "ign": "dvwnsaccount",
         "username": "dvwnsaccount",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3412,6 +3548,7 @@
       {
         "rank": 137,
         "player_id": 171,
+        "ign": "maveai",
         "username": "maveai",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3437,6 +3574,7 @@
       {
         "rank": 138,
         "player_id": 176,
+        "ign": "nqgaboy123",
         "username": "nqgaboy123",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3462,6 +3600,7 @@
       {
         "rank": 139,
         "player_id": 180,
+        "ign": "noyanemre",
         "username": "noyanemre",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3487,6 +3626,7 @@
       {
         "rank": 140,
         "player_id": 183,
+        "ign": "qlivx",
         "username": "qlivx",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3512,6 +3652,7 @@
       {
         "rank": 141,
         "player_id": 186,
+        "ign": "c7ez",
         "username": "c7ez",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3537,6 +3678,7 @@
       {
         "rank": 142,
         "player_id": 192,
+        "ign": "zlqnarr",
         "username": "zlqnarr",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3562,6 +3704,7 @@
       {
         "rank": 143,
         "player_id": 194,
+        "ign": "obyrns",
         "username": "obyrns",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3587,6 +3730,7 @@
       {
         "rank": 144,
         "player_id": 203,
+        "ign": "csesc",
         "username": "csesc",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3612,6 +3756,7 @@
       {
         "rank": 145,
         "player_id": 1,
+        "ign": "ricemonster08",
         "username": "ricemonster08",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3637,6 +3782,7 @@
       {
         "rank": 146,
         "player_id": 22,
+        "ign": "stellard1pto",
         "username": "stellard1pto",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3662,6 +3808,7 @@
       {
         "rank": 147,
         "player_id": 24,
+        "ign": "elk9909_",
         "username": "elk9909_",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3687,6 +3834,7 @@
       {
         "rank": 148,
         "player_id": 35,
+        "ign": ".akqza",
         "username": ".akqza",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3712,6 +3860,7 @@
       {
         "rank": 149,
         "player_id": 40,
+        "ign": "mxzvz",
         "username": "mxzvz",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3737,6 +3886,7 @@
       {
         "rank": 150,
         "player_id": 41,
+        "ign": "ezqmm_42407",
         "username": "ezqmm_42407",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3762,6 +3912,7 @@
       {
         "rank": 151,
         "player_id": 45,
+        "ign": "z1nu7",
         "username": "z1nu7",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3787,6 +3938,7 @@
       {
         "rank": 152,
         "player_id": 47,
+        "ign": "piri01557",
         "username": "piri01557",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3812,6 +3964,7 @@
       {
         "rank": 153,
         "player_id": 51,
+        "ign": "radmkk",
         "username": "radmkk",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3837,6 +3990,7 @@
       {
         "rank": 154,
         "player_id": 55,
+        "ign": "0lisworld",
         "username": "0lisworld",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3862,6 +4016,7 @@
       {
         "rank": 155,
         "player_id": 58,
+        "ign": "a.erox",
         "username": "a.erox",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3887,6 +4042,7 @@
       {
         "rank": 156,
         "player_id": 60,
+        "ign": "sobering.",
         "username": "sobering.",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3912,6 +4068,7 @@
       {
         "rank": 157,
         "player_id": 62,
+        "ign": "xqkaito",
         "username": "xqkaito",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3937,6 +4094,7 @@
       {
         "rank": 158,
         "player_id": 66,
+        "ign": "irfan_thesavage",
         "username": "irfan_thesavage",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3962,6 +4120,7 @@
       {
         "rank": 159,
         "player_id": 72,
+        "ign": "tx.nmz",
         "username": "tx.nmz",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -3987,6 +4146,7 @@
       {
         "rank": 160,
         "player_id": 78,
+        "ign": "dramenko",
         "username": "dramenko",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4012,6 +4172,7 @@
       {
         "rank": 161,
         "player_id": 80,
+        "ign": "spaceduck7578",
         "username": "spaceduck7578",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4037,6 +4198,7 @@
       {
         "rank": 162,
         "player_id": 82,
+        "ign": "qfgz",
         "username": "qfgz",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4062,6 +4224,7 @@
       {
         "rank": 163,
         "player_id": 83,
+        "ign": "mqkh.",
         "username": "mqkh.",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4087,6 +4250,7 @@
       {
         "rank": 164,
         "player_id": 89,
+        "ign": "w1jix",
         "username": "w1jix",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4112,6 +4276,7 @@
       {
         "rank": 165,
         "player_id": 99,
+        "ign": "mxkaql_alt_v2",
         "username": "mxkaql_alt_v2",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4137,6 +4302,7 @@
       {
         "rank": 166,
         "player_id": 104,
+        "ign": "haste9521",
         "username": "haste9521",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4162,6 +4328,7 @@
       {
         "rank": 167,
         "player_id": 109,
+        "ign": "ambynaur",
         "username": "ambynaur",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4187,6 +4354,7 @@
       {
         "rank": 168,
         "player_id": 118,
+        "ign": "nokqriis",
         "username": "nokqriis",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4212,6 +4380,7 @@
       {
         "rank": 169,
         "player_id": 120,
+        "ign": "exstr3mk1775",
         "username": "exstr3mk1775",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4237,6 +4406,7 @@
       {
         "rank": 170,
         "player_id": 121,
+        "ign": "mel.network",
         "username": "mel.network",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4262,6 +4432,7 @@
       {
         "rank": 171,
         "player_id": 130,
+        "ign": "nechno",
         "username": "nechno",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4287,6 +4458,7 @@
       {
         "rank": 172,
         "player_id": 138,
+        "ign": "jibrael2009",
         "username": "jibrael2009",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4312,6 +4484,7 @@
       {
         "rank": 173,
         "player_id": 141,
+        "ign": "_unodeuno_",
         "username": "_unodeuno_",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4337,6 +4510,7 @@
       {
         "rank": 174,
         "player_id": 146,
+        "ign": "vqiivx",
         "username": "vqiivx",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4362,6 +4536,7 @@
       {
         "rank": 175,
         "player_id": 148,
+        "ign": "bowen1232._07899",
         "username": "bowen1232._07899",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4387,6 +4562,7 @@
       {
         "rank": 176,
         "player_id": 150,
+        "ign": "lenaaaag59",
         "username": "lenaaaag59",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4412,6 +4588,7 @@
       {
         "rank": 177,
         "player_id": 151,
+        "ign": "itslollopvp",
         "username": "itslollopvp",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4437,6 +4614,7 @@
       {
         "rank": 178,
         "player_id": 152,
+        "ign": "klowzyx",
         "username": "klowzyx",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4462,6 +4640,7 @@
       {
         "rank": 179,
         "player_id": 156,
+        "ign": "ayush5503m",
         "username": "ayush5503m",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4487,6 +4666,7 @@
       {
         "rank": 180,
         "player_id": 157,
+        "ign": "nxze7",
         "username": "nxze7",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4512,6 +4692,7 @@
       {
         "rank": 181,
         "player_id": 161,
+        "ign": "mwy0001",
         "username": "mwy0001",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4537,6 +4718,7 @@
       {
         "rank": 182,
         "player_id": 163,
+        "ign": "saksham22shh_31681",
         "username": "saksham22shh_31681",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4562,6 +4744,7 @@
       {
         "rank": 183,
         "player_id": 164,
+        "ign": "rvcls",
         "username": "rvcls",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4587,6 +4770,7 @@
       {
         "rank": 184,
         "player_id": 165,
+        "ign": "douvettt_83389",
         "username": "douvettt_83389",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4612,6 +4796,7 @@
       {
         "rank": 185,
         "player_id": 166,
+        "ign": "lamqn",
         "username": "lamqn",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4637,6 +4822,7 @@
       {
         "rank": 186,
         "player_id": 167,
+        "ign": "thenoiseguy",
         "username": "thenoiseguy",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4662,6 +4848,7 @@
       {
         "rank": 187,
         "player_id": 172,
+        "ign": "l000kr",
         "username": "l000kr",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4687,6 +4874,7 @@
       {
         "rank": 188,
         "player_id": 173,
+        "ign": "rehmqan",
         "username": "rehmqan",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4712,6 +4900,7 @@
       {
         "rank": 189,
         "player_id": 174,
+        "ign": "xcosmictiger",
         "username": "xcosmictiger",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4737,6 +4926,7 @@
       {
         "rank": 190,
         "player_id": 175,
+        "ign": "xairmge",
         "username": "xairmge",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4762,6 +4952,7 @@
       {
         "rank": 191,
         "player_id": 177,
+        "ign": "iiiaiqzen",
         "username": "iiiaiqzen",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4787,6 +4978,7 @@
       {
         "rank": 192,
         "player_id": 178,
+        "ign": "viruzima6242",
         "username": "viruzima6242",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4812,6 +5004,7 @@
       {
         "rank": 193,
         "player_id": 181,
+        "ign": "justxjeyy",
         "username": "justxjeyy",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4837,6 +5030,7 @@
       {
         "rank": 194,
         "player_id": 185,
+        "ign": "vvvvvvvvvvvvvv1241",
         "username": "vvvvvvvvvvvvvv1241",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4862,6 +5056,7 @@
       {
         "rank": 195,
         "player_id": 188,
+        "ign": "divyansh0895",
         "username": "divyansh0895",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4887,6 +5082,7 @@
       {
         "rank": 196,
         "player_id": 190,
+        "ign": "kingofuchiha726",
         "username": "kingofuchiha726",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4912,6 +5108,7 @@
       {
         "rank": 197,
         "player_id": 191,
+        "ign": "cats5437",
         "username": "cats5437",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4937,6 +5134,7 @@
       {
         "rank": 198,
         "player_id": 193,
+        "ign": "oyvah",
         "username": "oyvah",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4962,6 +5160,7 @@
       {
         "rank": 199,
         "player_id": 197,
+        "ign": "itzveer357",
         "username": "itzveer357",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -4987,6 +5186,7 @@
       {
         "rank": 200,
         "player_id": 198,
+        "ign": "marooonism",
         "username": "marooonism",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -5012,6 +5212,7 @@
       {
         "rank": 201,
         "player_id": 199,
+        "ign": "5ivebtcs",
         "username": "5ivebtcs",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -5037,6 +5238,7 @@
       {
         "rank": 202,
         "player_id": 200,
+        "ign": "hclmtn",
         "username": "hclmtn",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -5062,6 +5264,7 @@
       {
         "rank": 203,
         "player_id": 201,
+        "ign": "qryvax",
         "username": "qryvax",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -5087,6 +5290,7 @@
       {
         "rank": 204,
         "player_id": 202,
+        "ign": "adarsha194gaming",
         "username": "adarsha194gaming",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -5112,6 +5316,7 @@
       {
         "rank": 205,
         "player_id": 205,
+        "ign": "sjfgt",
         "username": "sjfgt",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -5137,6 +5342,7 @@
       {
         "rank": 206,
         "player_id": 206,
+        "ign": "hb8031",
         "username": "hb8031",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -5162,6 +5368,7 @@
       {
         "rank": 207,
         "player_id": 207,
+        "ign": "jvkumi",
         "username": "jvkumi",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -5187,6 +5394,7 @@
       {
         "rank": 208,
         "player_id": 208,
+        "ign": "takerisks24z",
         "username": "takerisks24z",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -5212,6 +5420,7 @@
       {
         "rank": 209,
         "player_id": 209,
+        "ign": "pndxoxo",
         "username": "pndxoxo",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -5237,6 +5446,7 @@
       {
         "rank": 210,
         "player_id": 210,
+        "ign": "greentiredeyes",
         "username": "greentiredeyes",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -5262,6 +5472,7 @@
       {
         "rank": 211,
         "player_id": 211,
+        "ign": ".regretful__",
         "username": ".regretful__",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -5287,6 +5498,7 @@
       {
         "rank": 212,
         "player_id": 212,
+        "ign": "study_ishelps_us.grow",
         "username": "study_ishelps_us.grow",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -5312,6 +5524,7 @@
       {
         "rank": 213,
         "player_id": 213,
+        "ign": "hqejzs",
         "username": "hqejzs",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
@@ -5337,6 +5550,7 @@
       {
         "rank": 214,
         "player_id": 214,
+        "ign": "4ous3",
         "username": "4ous3",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
