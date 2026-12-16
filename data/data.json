@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T14:52:42.995346+00:00",
-  "updated": "2026-12-16T14:52:42.995346+00:00",
+  "generated_at": "2026-12-16T14:58:53.481859+00:00",
+  "updated": "2026-12-16T14:58:53.481859+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -2200,7 +2200,7 @@
       "player_id": 111,
       "ign": "mosrax.",
       "username": "mosrax.",
-      "avatar_url": "https://cdn.discordapp.com/avatars/1056585434530062468/a_882485fd366953bcf3e29174f8dc8635.gif?size=128",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1056585434530062468/a3b42a37d541eed5090f12054cf357c0.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 0,
