@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T20:31:57.610714+00:00",
-  "updated": "2026-12-17T20:31:57.610714+00:00",
+  "generated_at": "2026-12-17T21:02:08.899569+00:00",
+  "updated": "2026-12-17T21:02:08.899569+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -1303,7 +1303,7 @@
       "player_id": 88,
       "ign": "hiverbw",
       "username": "hiverbw",
-      "avatar_url": "https://cdn.discordapp.com/avatars/637247289231933478/a_7f26d1390302bdc20b2f6637329123a4.gif?size=128",
+      "avatar_url": "https://cdn.discordapp.com/avatars/637247289231933478/7f26d1390302bdc20b2f6637329123a4.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 33,
