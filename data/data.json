@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T05:05:54.828815+00:00",
-  "updated": "2026-12-17T05:05:54.828815+00:00",
+  "generated_at": "2026-12-17T05:12:04.383927+00:00",
+  "updated": "2026-12-17T05:12:04.383927+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -1924,7 +1924,7 @@
       "player_id": 119,
       "ign": "limpseal",
       "username": "limpseal",
-      "avatar_url": "https://cdn.discordapp.com/avatars/558809828118757376/3227bed26db76ed76e370d6283918771.png?size=128",
+      "avatar_url": "https://cdn.discordapp.com/avatars/558809828118757376/6082a4b54a5faa23e38062f9ebe7f4ef.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 10,
