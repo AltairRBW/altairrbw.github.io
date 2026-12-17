@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T14:25:10.587846+00:00",
-  "updated": "2026-12-17T14:25:10.587846+00:00",
+  "generated_at": "2026-12-17T16:31:28.296152+00:00",
+  "updated": "2026-12-17T16:31:28.296152+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -4477,7 +4477,7 @@
       "player_id": 188,
       "ign": "divyansh0895",
       "username": "divyansh0895",
-      "avatar_url": "https://cdn.discordapp.com/avatars/1175733911448457226/4f66e18f932e3eee15dfe72d07e28a1f.png?size=128",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1175733911448457226/56fd9c45c372435e91ea1363f597bc15.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 0,
