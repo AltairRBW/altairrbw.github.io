@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T17:46:23.999643+00:00",
-  "updated": "2026-12-18T17:46:23.999643+00:00",
+  "generated_at": "2026-12-18T19:34:38.289992+00:00",
+  "updated": "2026-12-18T19:34:38.289992+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -866,7 +866,7 @@
       "player_id": 36,
       "ign": "vWxndrq",
       "username": "vWxndrq",
-      "avatar_url": "discorddefault.jpg",
+      "avatar_url": "https://cdn.discordapp.com/avatars/994839377622597804/5dd8f0a65fbe3d94817041f4f69a82a6.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 56,
