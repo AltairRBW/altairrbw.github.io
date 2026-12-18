@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T10:39:35.739228+00:00",
-  "updated": "2026-12-18T10:39:35.739228+00:00",
+  "generated_at": "2026-12-18T13:45:55.405527+00:00",
+  "updated": "2026-12-18T13:45:55.405527+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -820,7 +820,7 @@
       "player_id": 42,
       "ign": "pinwall",
       "username": "pinwall",
-      "avatar_url": "https://cdn.discordapp.com/avatars/1446808084700987549/058d9cc58980a710d008b6f80103e16f.png?size=128",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1446808084700987549/0294f16dce02621fc4de9f81146fca27.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 57,
