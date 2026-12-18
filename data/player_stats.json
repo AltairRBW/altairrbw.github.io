@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T14:25:10.587846+00:00",
+  "generated_at": "2026-12-18T10:15:23.024414+00:00",
   "summary": {
-    "registered_players": 215,
+    "registered_players": 216,
     "ranked_players": 0,
-    "leaderboard_entries": 215,
+    "leaderboard_entries": 216,
     "modes": 1
   },
   "players": {
@@ -6004,6 +6004,34 @@
       "player_id": 215,
       "ign": "kqruu",
       "username": "kqruu",
+      "modes": {
+        "bedwars_squads": {
+          "elo": 0,
+          "highest_elo": 0,
+          "season_peak_elo": 0,
+          "wins": 0,
+          "losses": 0,
+          "games_played": 0,
+          "quits": 0,
+          "current_rank": "Unranked",
+          "win_rate": 0.0,
+          "kdr": 0.0,
+          "stats": {
+            "beds_destroyed": 0,
+            "final_kills": 0,
+            "final_deaths": 0,
+            "kills": 0,
+            "deaths": 0,
+            "mid_emeralds": 0,
+            "mvp": 0
+          }
+        }
+      }
+    },
+    "216": {
+      "player_id": 216,
+      "ign": "knusel",
+      "username": "knusel",
       "modes": {
         "bedwars_squads": {
           "elo": 0,
