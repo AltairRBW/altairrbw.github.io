@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T10:15:23.024414+00:00",
+  "generated_at": "2026-12-18T10:39:35.739228+00:00",
   "summary": {
     "registered_players": 216,
     "ranked_players": 0,
@@ -220,8 +220,8 @@
       {
         "rank": 9,
         "player_id": 64,
-        "ign": "q6hx",
-        "username": "q6hx",
+        "ign": "rwmyy",
+        "username": "rwmyy",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
         "elo": 141,
