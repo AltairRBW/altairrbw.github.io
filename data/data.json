@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T19:34:38.289992+00:00",
-  "updated": "2026-12-18T19:34:38.289992+00:00",
+  "generated_at": "2026-12-18T20:52:50.784587+00:00",
+  "updated": "2026-12-18T20:52:50.784587+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -3028,7 +3028,7 @@
       "player_id": 132,
       "ign": "lfdgdlrg",
       "username": "lfdgdlrg",
-      "avatar_url": "https://cdn.discordapp.com/avatars/1016080278801883248/ed4e03edd394b24c3a3cae371f134021.png?size=128",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1016080278801883248/7b1668ddb26dd39aa85218e78e541f9f.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 0,
