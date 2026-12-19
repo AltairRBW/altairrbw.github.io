@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T00:35:20.402909+00:00",
-  "updated": "2026-12-19T00:35:20.402909+00:00",
+  "generated_at": "2026-12-19T10:29:52.512220+00:00",
+  "updated": "2026-12-19T10:29:52.512220+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -4776,7 +4776,7 @@
       "player_id": 208,
       "ign": "takerisks24z",
       "username": "takerisks24z",
-      "avatar_url": "https://cdn.discordapp.com/avatars/1209584826898976839/e07a4310a8327cd8a2422259af002cf3.png?size=128",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1209584826898976839/8b9235d09e69da72e0ae8da5806b1942.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 0,
