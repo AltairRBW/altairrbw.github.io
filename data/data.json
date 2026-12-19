@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T15:36:35.007793+00:00",
-  "updated": "2026-12-19T15:36:35.007793+00:00",
+  "generated_at": "2026-12-19T15:48:45.654890+00:00",
+  "updated": "2026-12-19T15:48:45.654890+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -4960,7 +4960,7 @@
       "player_id": 216,
       "ign": "knusel",
       "username": "knusel",
-      "avatar_url": "https://cdn.discordapp.com/avatars/1293569919434100862/c385d40ff30b9720454fddfb8864ec51.png?size=128",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1293569919434100862/5972edd35d89f729096eeab2c5dee1c4.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 0,
