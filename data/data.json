@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T16:54:57.305901+00:00",
-  "updated": "2026-12-19T16:54:57.305901+00:00",
+  "generated_at": "2026-12-19T18:24:02.419289+00:00",
+  "updated": "2026-12-19T18:24:02.419289+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -4983,7 +4983,7 @@
       "player_id": 217,
       "ign": "talgn",
       "username": "talgn",
-      "avatar_url": "discorddefault.jpg",
+      "avatar_url": "https://cdn.discordapp.com/avatars/529965420791201804/2cd3746c76d35e4c3f3c51073781da99.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 0,
