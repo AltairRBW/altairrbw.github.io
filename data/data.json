@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T19:08:33.545671+00:00",
-  "updated": "2026-12-20T19:08:33.545671+00:00",
+  "generated_at": "2026-12-20T19:50:46.824671+00:00",
+  "updated": "2026-12-20T19:50:46.824671+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -3649,7 +3649,7 @@
       "player_id": 72,
       "ign": "tx.nmz",
       "username": "tx.nmz",
-      "avatar_url": "https://cdn.discordapp.com/avatars/938519856171585537/46fb8c3e19ce74ae8e3a8e05d3ce3ffd.png?size=128",
+      "avatar_url": "https://cdn.discordapp.com/avatars/938519856171585537/61dd1a83bfb19b1708892bbb3e45aed4.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 0,
