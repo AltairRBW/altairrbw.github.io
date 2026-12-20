@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T19:50:46.824671+00:00",
-  "updated": "2026-12-20T19:50:46.824671+00:00",
+  "generated_at": "2026-12-20T20:32:57.700958+00:00",
+  "updated": "2026-12-20T20:32:57.700958+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -4040,7 +4040,7 @@
       "player_id": 150,
       "ign": "lenaaaag59",
       "username": "lenaaaag59",
-      "avatar_url": "https://cdn.discordapp.com/avatars/1413315222944354414/1d6cf7a5ce13a1fb9e4963463ffa8995.png?size=128",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1413315222944354414/39ced55414c0ddeda334f60d76b4d30e.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 0,
