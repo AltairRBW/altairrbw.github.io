@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T05:13:16.405845+00:00",
-  "updated": "2026-12-20T05:13:16.405845+00:00",
+  "generated_at": "2026-12-20T05:31:26.368156+00:00",
+  "updated": "2026-12-20T05:31:26.368156+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -3166,7 +3166,7 @@
       "player_id": 176,
       "ign": "nqgaboy123",
       "username": "nqgaboy123",
-      "avatar_url": "https://cdn.discordapp.com/avatars/1352019951245852755/48bbb4bae4cf2bb14f88a73779c58f1f.png?size=128",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1352019951245852755/bf238a30e280d0cc1e92da7bddf1dc86.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 0,
