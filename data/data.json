@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T04:19:04.726197+00:00",
-  "updated": "2026-12-20T04:19:04.726197+00:00",
+  "generated_at": "2026-12-20T05:13:16.405845+00:00",
+  "updated": "2026-12-20T05:13:16.405845+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -613,7 +613,7 @@
       "player_id": 21,
       "ign": "Just 8 cps",
       "username": "Just 8 cps",
-      "avatar_url": "https://cdn.discordapp.com/avatars/1215402495145414709/e746fd68cfb5ecbc5db4fb7394648140.png?size=128",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1215402495145414709/d510fc979bfa75165d462c0633fec6e6.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 70,
