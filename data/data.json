@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T13:44:31.132696+00:00",
-  "updated": "2026-12-21T13:44:31.132696+00:00",
+  "generated_at": "2026-12-21T13:50:42.323655+00:00",
+  "updated": "2026-12-21T13:50:42.323655+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -427,8 +427,8 @@
     },
     {
       "player_id": 5,
-      "ign": "zdvwn",
-      "username": "zdvwn",
+      "ign": "Kqn1k",
+      "username": "Kqn1k",
       "avatar_url": "https://cdn.discordapp.com/avatars/750196117018378280/1b5d2634610970af6abf78454764baa0.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
