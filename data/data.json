@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T09:28:30.302719+00:00",
-  "updated": "2026-12-21T09:28:30.302719+00:00",
+  "generated_at": "2026-12-21T13:44:31.132696+00:00",
+  "updated": "2026-12-21T13:44:31.132696+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -5052,7 +5052,7 @@
       "player_id": 220,
       "ign": "oskar tomato",
       "username": "oskar tomato",
-      "avatar_url": "discorddefault.jpg",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1432506373077471283/1d10356c11f3681f1eb7b47b6ad33345.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 0,
@@ -5075,7 +5075,7 @@
       "player_id": 221,
       "ign": "failgaming8062",
       "username": "failgaming8062",
-      "avatar_url": "discorddefault.jpg",
+      "avatar_url": "https://cdn.discordapp.com/avatars/874362396641198120/e55fe44a92527f2a022d7c6b480498ad.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 0,
