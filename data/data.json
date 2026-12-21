@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T20:50:45.011492+00:00",
-  "updated": "2026-12-21T20:50:45.011492+00:00",
+  "generated_at": "2026-12-21T21:38:56.135030+00:00",
+  "updated": "2026-12-21T21:38:56.135030+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -314,7 +314,7 @@
       "player_id": 26,
       "ign": "kallen79",
       "username": "kallen79",
-      "avatar_url": "https://cdn.discordapp.com/avatars/1064943068308066395/3ff8ba861ac57ff5bd056c7b1adf5d32.png?size=128",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1064943068308066395/d70187c2acc0f5881a4a892713ed0249.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 103,
@@ -1188,7 +1188,7 @@
       "player_id": 79,
       "ign": "corlayy",
       "username": "corlayy",
-      "avatar_url": "discorddefault.jpg",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1428872843579494570/b77268abc204e8c67fe67fb0a9951dcb.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 40,
