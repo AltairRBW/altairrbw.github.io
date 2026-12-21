@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T15:50:40.325281+00:00",
+  "generated_at": "2026-12-21T17:55:18.421328+00:00",
   "summary": {
     "registered_players": 222,
-    "ranked_players": 0,
-    "leaderboard_entries": 222,
-    "modes": 1
+    "ranked_players": 2,
+    "leaderboard_entries": 224,
+    "modes": 2
   },
   "players": {
     "1": {
@@ -145,6 +145,19 @@
             "mid_emeralds": 479,
             "mvp": 0
           }
+        },
+        "capture_the_flag": {
+          "elo": 0,
+          "highest_elo": 0,
+          "season_peak_elo": 0,
+          "wins": 0,
+          "losses": 1,
+          "games_played": 1,
+          "quits": 0,
+          "current_rank": "Unranked",
+          "win_rate": 0.0,
+          "kdr": 0.0,
+          "stats": {}
         }
       }
     },
@@ -201,6 +214,19 @@
             "mid_emeralds": 313,
             "mvp": 1
           }
+        },
+        "capture_the_flag": {
+          "elo": 30,
+          "highest_elo": 30,
+          "season_peak_elo": 30,
+          "wins": 1,
+          "losses": 0,
+          "games_played": 1,
+          "quits": 0,
+          "current_rank": "Unranked",
+          "win_rate": 100.0,
+          "kdr": 0.0,
+          "stats": {}
         }
       }
     },
