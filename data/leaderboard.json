@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T13:56:54.712673+00:00",
+  "generated_at": "2026-12-21T14:38:12.791444+00:00",
   "summary": {
     "registered_players": 221,
     "ranked_players": 0,
@@ -37,6 +37,32 @@
       },
       {
         "rank": 2,
+        "player_id": 2,
+        "ign": "iDvsk",
+        "username": "iDvsk",
+        "mode_id": "bedwars_squads",
+        "mode_name": "BedWars",
+        "elo": 452,
+        "highest_elo": 503,
+        "season_peak_elo": 503,
+        "wins": 39,
+        "losses": 14,
+        "games_played": 53,
+        "current_rank": "Gold",
+        "win_rate": 73.58,
+        "kdr": 1.35,
+        "stats": {
+          "beds_destroyed": 34,
+          "final_kills": 76,
+          "final_deaths": 15,
+          "kills": 147,
+          "deaths": 109,
+          "mid_emeralds": 443,
+          "mvp": 11
+        }
+      },
+      {
+        "rank": 3,
         "player_id": 126,
         "ign": "midfighting",
         "username": "midfighting",
@@ -62,7 +88,7 @@
         }
       },
       {
-        "rank": 3,
+        "rank": 4,
         "player_id": 70,
         "ign": "qop.y",
         "username": "qop.y",
@@ -88,7 +114,7 @@
         }
       },
       {
-        "rank": 4,
+        "rank": 5,
         "player_id": 69,
         "ign": "0bserval",
         "username": "0bserval",
@@ -114,7 +140,7 @@
         }
       },
       {
-        "rank": 5,
+        "rank": 6,
         "player_id": 77,
         "ign": "comboeywa",
         "username": "comboeywa",
@@ -140,7 +166,7 @@
         }
       },
       {
-        "rank": 6,
+        "rank": 7,
         "player_id": 74,
         "ign": "bqriis",
         "username": "bqriis",
@@ -166,7 +192,7 @@
         }
       },
       {
-        "rank": 7,
+        "rank": 8,
         "player_id": 30,
         "ign": "ayumu_1936",
         "username": "ayumu_1936",
@@ -192,7 +218,7 @@
         }
       },
       {
-        "rank": 8,
+        "rank": 9,
         "player_id": 12,
         "ign": "zdvwn",
         "username": "zdvwn",
@@ -218,7 +244,7 @@
         }
       },
       {
-        "rank": 9,
+        "rank": 10,
         "player_id": 64,
         "ign": "rwmyy",
         "username": "rwmyy",
@@ -244,7 +270,7 @@
         }
       },
       {
-        "rank": 10,
+        "rank": 11,
         "player_id": 67,
         "ign": "iamxenqrl",
         "username": "iamxenqrl",
@@ -270,7 +296,7 @@
         }
       },
       {
-        "rank": 11,
+        "rank": 12,
         "player_id": 93,
         "ign": "sobr131",
         "username": "sobr131",
@@ -296,7 +322,7 @@
         }
       },
       {
-        "rank": 12,
+        "rank": 13,
         "player_id": 34,
         "ign": "yo_kemii",
         "username": "yo_kemii",
@@ -322,7 +348,7 @@
         }
       },
       {
-        "rank": 13,
+        "rank": 14,
         "player_id": 26,
         "ign": "kallen79",
         "username": "kallen79",
@@ -348,7 +374,7 @@
         }
       },
       {
-        "rank": 14,
+        "rank": 15,
         "player_id": 117,
         "ign": "katsukira1",
         "username": "katsukira1",
@@ -374,7 +400,7 @@
         }
       },
       {
-        "rank": 15,
+        "rank": 16,
         "player_id": 59,
         "ign": "iska2iska",
         "username": "iska2iska",
@@ -400,7 +426,7 @@
         }
       },
       {
-        "rank": 16,
+        "rank": 17,
         "player_id": 7,
         "ign": "nokqrii",
         "username": "nokqrii",
@@ -426,7 +452,7 @@
         }
       },
       {
-        "rank": 17,
+        "rank": 18,
         "player_id": 8,
         "ign": "favistic",
         "username": "favistic",
@@ -452,7 +478,7 @@
         }
       },
       {
-        "rank": 18,
+        "rank": 19,
         "player_id": 131,
         "ign": "y3ul",
         "username": "y3ul",
@@ -478,7 +504,7 @@
         }
       },
       {
-        "rank": 19,
+        "rank": 20,
         "player_id": 5,
         "ign": "Kqn1k",
         "username": "Kqn1k",
@@ -504,7 +530,7 @@
         }
       },
       {
-        "rank": 20,
+        "rank": 21,
         "player_id": 85,
         "ign": "_hqsk_",
         "username": "_hqsk_",
@@ -530,7 +556,7 @@
         }
       },
       {
-        "rank": 21,
+        "rank": 22,
         "player_id": 103,
         "ign": "elektr1xxx",
         "username": "elektr1xxx",
@@ -556,7 +582,7 @@
         }
       },
       {
-        "rank": 22,
+        "rank": 23,
         "player_id": 10,
         "ign": "4ceiii_",
         "username": "4ceiii_",
@@ -582,7 +608,7 @@
         }
       },
       {
-        "rank": 23,
+        "rank": 24,
         "player_id": 56,
         "ign": "alex627738",
         "username": "alex627738",
@@ -608,7 +634,7 @@
         }
       },
       {
-        "rank": 24,
+        "rank": 25,
         "player_id": 9,
         "ign": "KeLLyy1677",
         "username": "KeLLyy1677",
@@ -634,7 +660,7 @@
         }
       },
       {
-        "rank": 25,
+        "rank": 26,
         "player_id": 143,
         "ign": "pzci",
         "username": "pzci",
@@ -660,7 +686,7 @@
         }
       },
       {
-        "rank": 26,
+        "rank": 27,
         "player_id": 187,
         "ign": "grxfics_",
         "username": "grxfics_",
@@ -686,7 +712,7 @@
         }
       },
       {
-        "rank": 27,
+        "rank": 28,
         "player_id": 21,
         "ign": "Just 8 cps",
         "username": "Just 8 cps",
@@ -712,7 +738,7 @@
         }
       },
       {
-        "rank": 28,
+        "rank": 29,
         "player_id": 182,
         "ign": "bnyyxx_",
         "username": "bnyyxx_",
@@ -738,7 +764,7 @@
         }
       },
       {
-        "rank": 29,
+        "rank": 30,
         "player_id": 102,
         "ign": "ta0h",
         "username": "ta0h",
@@ -764,7 +790,7 @@
         }
       },
       {
-        "rank": 30,
+        "rank": 31,
         "player_id": 195,
         "ign": "Prejudice",
         "username": "Prejudice",
@@ -790,7 +816,7 @@
         }
       },
       {
-        "rank": 31,
+        "rank": 32,
         "player_id": 110,
         "ign": "crstbel",
         "username": "crstbel",
@@ -816,7 +842,7 @@
         }
       },
       {
-        "rank": 32,
+        "rank": 33,
         "player_id": 73,
         "ign": "qslemgamez",
         "username": "qslemgamez",
@@ -839,32 +865,6 @@
           "deaths": 0,
           "mid_emeralds": 0,
           "mvp": 0
-        }
-      },
-      {
-        "rank": 33,
-        "player_id": 2,
-        "ign": "iDvsk",
-        "username": "iDvsk",
-        "mode_id": "bedwars_squads",
-        "mode_name": "BedWars",
-        "elo": 59,
-        "highest_elo": 503,
-        "season_peak_elo": 503,
-        "wins": 39,
-        "losses": 14,
-        "games_played": 53,
-        "current_rank": "Unranked",
-        "win_rate": 73.58,
-        "kdr": 1.35,
-        "stats": {
-          "beds_destroyed": 34,
-          "final_kills": 76,
-          "final_deaths": 15,
-          "kills": 147,
-          "deaths": 109,
-          "mid_emeralds": 443,
-          "mvp": 11
         }
       },
       {
