@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T15:50:40.325281+00:00",
-  "updated": "2026-12-21T15:50:40.325281+00:00",
+  "generated_at": "2026-12-21T17:13:00.226899+00:00",
+  "updated": "2026-12-21T17:13:00.226899+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -5098,7 +5098,7 @@
       "player_id": 222,
       "ign": "horzenic",
       "username": "horzenic",
-      "avatar_url": "discorddefault.jpg",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1180171038097678356/fbed0b854f538fbe5da4452f9a1b9e41.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 0,
