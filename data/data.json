@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T17:20:10.688389+00:00",
-  "updated": "2026-12-22T17:20:10.688389+00:00",
+  "generated_at": "2026-12-22T19:20:36.518832+00:00",
+  "updated": "2026-12-22T19:20:36.518832+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -2407,7 +2407,7 @@
       "player_id": 196,
       "ign": "w7rxd",
       "username": "w7rxd",
-      "avatar_url": "discorddefault.jpg",
+      "avatar_url": "https://cdn.discordapp.com/avatars/851715919893102612/9b6f3b59143a74e6085e58637fe83836.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 0,
