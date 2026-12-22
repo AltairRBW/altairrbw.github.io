@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T09:05:58.413218+00:00",
+  "generated_at": "2026-12-22T09:12:11.768743+00:00",
   "summary": {
     "registered_players": 222,
     "ranked_players": 4,
@@ -5816,8 +5816,12 @@
         "games_played": 1,
         "current_rank": "Unranked",
         "win_rate": 100.0,
-        "kdr": 0.0,
-        "stats": {}
+        "kdr": 7.0,
+        "stats": {
+          "kills": 7,
+          "mvp": 2,
+          "deaths": 1
+        }
       },
       {
         "rank": 3,
@@ -5852,8 +5856,11 @@
         "games_played": 1,
         "current_rank": "Unranked",
         "win_rate": 0.0,
-        "kdr": 0.0,
-        "stats": {}
+        "kdr": 0.14,
+        "stats": {
+          "deaths": 7,
+          "kills": 1
+        }
       }
     ]
   }
