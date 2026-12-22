@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T00:15:30.718177+00:00",
-  "updated": "2026-12-22T00:15:30.718177+00:00",
+  "generated_at": "2026-12-22T01:21:42.806009+00:00",
+  "updated": "2026-12-22T01:21:42.806009+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -2154,7 +2154,7 @@
       "player_id": 129,
       "ign": "FuturNo0b302",
       "username": "FuturNo0b302",
-      "avatar_url": "https://cdn.discordapp.com/avatars/1126002694935564301/f7c6d5dd8695c8fb6f1f8deb85053648.png?size=128",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1126002694935564301/232d3fa9b546a82134f5a22efc1fb76e.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 0,
