@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T08:29:33.405247+00:00",
-  "updated": "2026-12-22T08:29:33.405247+00:00",
+  "generated_at": "2026-12-22T08:47:45.149850+00:00",
+  "updated": "2026-12-22T08:47:45.149850+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -979,8 +979,8 @@
     },
     {
       "player_id": 20,
-      "ign": "TipDuy3010",
-      "username": "TipDuy3010",
+      "ign": "A18 Bionic",
+      "username": "A18 Bionic",
       "avatar_url": "https://cdn.discordapp.com/avatars/624191654282395648/3c2b491ae704c0d3c8fe3019beec5ac9.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
