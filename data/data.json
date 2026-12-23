@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T00:39:34.679409+00:00",
-  "updated": "2026-12-23T00:39:34.679409+00:00",
+  "generated_at": "2026-12-23T05:27:58.553564+00:00",
+  "updated": "2026-12-23T05:27:58.553564+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -912,7 +912,7 @@
       "player_id": 32,
       "ign": "reuiin",
       "username": "reuiin",
-      "avatar_url": "https://cdn.discordapp.com/avatars/1003956227950247986/0fe701aae21026f7648aa16cb5b0627b.png?size=128",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1003956227950247986/74f0e453015ef98b56b523bc028130c1.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 56,
