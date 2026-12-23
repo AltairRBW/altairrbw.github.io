@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T10:46:32.671251+00:00",
-  "updated": "2026-12-23T10:46:32.671251+00:00",
+  "generated_at": "2026-12-23T11:40:47.160127+00:00",
+  "updated": "2026-12-23T11:40:47.160127+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -3281,7 +3281,7 @@
       "player_id": 194,
       "ign": "obyrns",
       "username": "obyrns",
-      "avatar_url": "https://cdn.discordapp.com/avatars/1219106288504672426/f6064969e09709fee0c57239852d78f7.png?size=128",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1219106288504672426/d511f2cf933f7ddf955f97048c970294.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 0,
