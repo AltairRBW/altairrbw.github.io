@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T05:27:58.553564+00:00",
-  "updated": "2026-12-23T05:27:58.553564+00:00",
+  "generated_at": "2026-12-23T08:34:15.942773+00:00",
+  "updated": "2026-12-23T08:34:15.942773+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -3810,7 +3810,7 @@
       "player_id": 104,
       "ign": "haste9521",
       "username": "haste9521",
-      "avatar_url": "https://cdn.discordapp.com/avatars/1207056731696533577/02cb05c4c8154a3162efaefcf4c68fc1.png?size=128",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1207056731696533577/9ea2afb58883cdb67d97e69f520bc621.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 0,
