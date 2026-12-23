@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T08:34:15.942773+00:00",
-  "updated": "2026-12-23T08:34:15.942773+00:00",
+  "generated_at": "2026-12-23T10:46:32.671251+00:00",
+  "updated": "2026-12-23T10:46:32.671251+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -381,8 +381,8 @@
     },
     {
       "player_id": 7,
-      "ign": "nokqrii",
-      "username": "nokqrii",
+      "ign": "Hiive Scrim",
+      "username": "Hiive Scrim",
       "avatar_url": "https://cdn.discordapp.com/avatars/1076541222887379028/e7ac5a5b3e1a66f835a1c79a73a7f141.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
@@ -5211,8 +5211,8 @@
     },
     {
       "player_id": 7,
-      "ign": "nokqrii",
-      "username": "nokqrii",
+      "ign": "Hiive Scrim",
+      "username": "Hiive Scrim",
       "avatar_url": "https://cdn.discordapp.com/avatars/1076541222887379028/e7ac5a5b3e1a66f835a1c79a73a7f141.png?size=128",
       "mode_id": "capture_the_flag",
       "game": "Capture the Flag",
