@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T08:24:45.236774+00:00",
-  "updated": "2026-12-24T08:24:45.236774+00:00",
+  "generated_at": "2026-12-24T09:00:56.740301+00:00",
+  "updated": "2026-12-24T09:00:56.740301+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -2384,7 +2384,7 @@
       "player_id": 170,
       "ign": "jvnio",
       "username": "jvnio",
-      "avatar_url": "https://cdn.discordapp.com/avatars/695674540088492073/284d2d4976ff364b6e757525153e47b2.png?size=128",
+      "avatar_url": "https://cdn.discordapp.com/avatars/695674540088492073/19be8733f41f05f9f7460b945a4f2476.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 0,
