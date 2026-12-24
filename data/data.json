@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T10:25:22.081924+00:00",
-  "updated": "2026-12-24T10:25:22.081924+00:00",
+  "generated_at": "2026-12-24T11:55:36.794481+00:00",
+  "updated": "2026-12-24T11:55:36.794481+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -38,7 +38,7 @@
       "player_id": 2,
       "ign": "duskXI",
       "username": "duskXI",
-      "avatar_url": "https://cdn.discordapp.com/avatars/1522299423554535479/16c5367c624f05d23300dc428e62eb1a.png?size=128",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1522299423554535479/e44919501c153dc5ac52150063c2edbf.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 452,
@@ -682,7 +682,7 @@
       "player_id": 102,
       "ign": "ta0h",
       "username": "ta0h",
-      "avatar_url": "https://cdn.discordapp.com/avatars/306734183894745097/36c8fc2cd46cf4c25a9ac534dbe9b542.png?size=128",
+      "avatar_url": "https://cdn.discordapp.com/avatars/306734183894745097/2007e210f869305a7a142d1246187e6f.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 66,
