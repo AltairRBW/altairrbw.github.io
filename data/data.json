@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T12:43:48.805696+00:00",
-  "updated": "2026-12-24T12:43:48.805696+00:00",
+  "generated_at": "2026-12-24T13:38:01.064517+00:00",
+  "updated": "2026-12-24T13:38:01.064517+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -4132,7 +4132,7 @@
       "player_id": 157,
       "ign": "nxze7",
       "username": "nxze7",
-      "avatar_url": "https://cdn.discordapp.com/avatars/1495489997657341972/ed9dc77ce7f194958d409cbe6cdbf66b.png?size=128",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1495489997657341972/71665af0b30963d33997e16fc08d16a1.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 0,
