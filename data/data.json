@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T16:50:34.213185+00:00",
-  "updated": "2026-12-24T16:50:34.213185+00:00",
+  "generated_at": "2026-12-24T17:56:47.961640+00:00",
+  "updated": "2026-12-24T17:56:47.961640+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -682,7 +682,7 @@
       "player_id": 102,
       "ign": "ta0h",
       "username": "ta0h",
-      "avatar_url": "https://cdn.discordapp.com/avatars/306734183894745097/a8c5a225273c9adac95c15ffc8148492.png?size=128",
+      "avatar_url": "https://cdn.discordapp.com/avatars/306734183894745097/ac4ce322a595ddbf6a6f998f14c0f196.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 66,
