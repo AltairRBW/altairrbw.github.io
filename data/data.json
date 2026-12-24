@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T14:17:15.381894+00:00",
-  "updated": "2026-12-23T14:17:15.381894+00:00",
+  "generated_at": "2026-12-24T04:30:13.478319+00:00",
+  "updated": "2026-12-24T04:30:13.478319+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -1188,7 +1188,7 @@
       "player_id": 79,
       "ign": "corlayy",
       "username": "corlayy",
-      "avatar_url": "https://cdn.discordapp.com/avatars/1428872843579494570/b77268abc204e8c67fe67fb0a9951dcb.png?size=128",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1428872843579494570/423ec684987da1b70f7e8a30c7599bf2.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 40,
