@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T04:48:24.242328+00:00",
-  "updated": "2026-12-24T04:48:24.242328+00:00",
+  "generated_at": "2026-12-24T08:24:45.236774+00:00",
+  "updated": "2026-12-24T08:24:45.236774+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -107,7 +107,7 @@
       "player_id": 69,
       "ign": "0bserval",
       "username": "0bserval",
-      "avatar_url": "https://cdn.discordapp.com/avatars/1113809865639460974/36d5432190a4acb0908cbb89424e254a.png?size=128",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1113809865639460974/c4cd8794671a474320bc870200438217.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 188,
