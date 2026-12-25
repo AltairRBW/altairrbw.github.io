@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T13:10:22.724444+00:00",
-  "updated": "2026-12-25T13:10:22.724444+00:00",
+  "generated_at": "2026-12-25T16:10:42.043602+00:00",
+  "updated": "2026-12-25T16:10:42.043602+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -5144,7 +5144,7 @@
       "player_id": 224,
       "ign": "rswai",
       "username": "rswai",
-      "avatar_url": "https://cdn.discordapp.com/avatars/1501985643344171049/d414d9eb20dbc1ea13ed85b72a69dc16.png?size=128",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1501985643344171049/2c4f2c478fa4277c27b045694fea25fb.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 0,
@@ -5190,7 +5190,7 @@
       "player_id": 226,
       "ign": "Vortex why",
       "username": "Vortex why",
-      "avatar_url": "https://cdn.discordapp.com/avatars/1192781168630845470/b2d3d1e85b06586d0406d4270f615821.png?size=128",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1192781168630845470/1365454dffba93b00632ed7ed259ac43.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 0,
