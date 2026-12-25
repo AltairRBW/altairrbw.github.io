@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T20:17:32.907400+00:00",
-  "updated": "2026-12-25T20:17:32.907400+00:00",
+  "generated_at": "2026-12-25T22:41:51.064790+00:00",
+  "updated": "2026-12-25T22:41:51.064790+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -1372,7 +1372,7 @@
       "player_id": 159,
       "ign": "zRqbin",
       "username": "zRqbin",
-      "avatar_url": "https://cdn.discordapp.com/avatars/160962543488073728/747dacc8797d0fd56e2aff53c6f46eb0.png?size=128",
+      "avatar_url": "https://cdn.discordapp.com/avatars/160962543488073728/5a6c6905befd5611cd4acb246f8c5105.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 32,
