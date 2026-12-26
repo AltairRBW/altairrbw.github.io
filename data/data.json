@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T06:42:44.823488+00:00",
-  "updated": "2026-12-26T06:42:44.823488+00:00",
+  "generated_at": "2026-12-26T11:37:10.237748+00:00",
+  "updated": "2026-12-26T11:37:10.237748+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -2545,7 +2545,7 @@
       "player_id": 91,
       "ign": "frann037",
       "username": "frann037",
-      "avatar_url": "https://cdn.discordapp.com/avatars/1391035407063584788/dcecd2806879b282437dfd91ab370598.png?size=128",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1391035407063584788/d13a5e71896ceacb88861f578f09283d.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 0,
