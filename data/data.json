@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T13:31:34.435922+00:00",
-  "updated": "2026-12-26T13:31:34.435922+00:00",
+  "generated_at": "2026-12-26T15:39:36.002696+00:00",
+  "updated": "2026-12-26T15:39:36.002696+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -5167,7 +5167,7 @@
       "player_id": 225,
       "ign": "ItsMeRajj69",
       "username": "ItsMeRajj69",
-      "avatar_url": "discorddefault.jpg",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1115253675456209028/64b1df0af77a7211005abf9cbee5b4f0.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 0,
