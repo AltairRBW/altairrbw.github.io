@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T01:12:10.589790+00:00",
-  "updated": "2026-12-26T01:12:10.589790+00:00",
+  "generated_at": "2026-12-26T06:00:33.635863+00:00",
+  "updated": "2026-12-26T06:00:33.635863+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -2269,7 +2269,7 @@
       "player_id": 86,
       "ign": "rynpxwer",
       "username": "rynpxwer",
-      "avatar_url": "https://cdn.discordapp.com/avatars/1511322351474839653/e357f62ef6732702891b56c5d898940a.png?size=128",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1511322351474839653/e1608f5f895c2189243a4ffcc9743d2a.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 0,
