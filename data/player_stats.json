@@ -1,11 +1,297 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T15:51:13.334955+00:00",
+  "generated_at": "2026-12-31T05:05:49.010474+00:00",
   "summary": {
-    "registered_players": 0,
-    "ranked_players": 0,
-    "leaderboard_entries": 0,
-    "modes": 0
+    "registered_players": 4,
+    "ranked_players": 4,
+    "leaderboard_entries": 14,
+    "modes": 4
   },
-  "players": {}
+  "players": {
+    "1": {
+      "player_id": 1,
+      "ign": "Kqn1k",
+      "username": "Kqn1k",
+      "modes": {
+        "bedwars_squads": {
+          "elo": 0,
+          "highest_elo": 0,
+          "season_peak_elo": 0,
+          "wins": 0,
+          "losses": 0,
+          "games_played": 0,
+          "quits": 0,
+          "current_rank": "Unranked",
+          "win_rate": 0.0,
+          "kdr": 0.0,
+          "stats": {
+            "beds_destroyed": 0,
+            "final_kills": 0,
+            "final_deaths": 0,
+            "kills": 0,
+            "deaths": 0,
+            "mid_emeralds": 0,
+            "mvp": 0
+          }
+        },
+        "bedwars_duels": {
+          "elo": 0,
+          "highest_elo": 0,
+          "season_peak_elo": 0,
+          "wins": 0,
+          "losses": 1,
+          "games_played": 1,
+          "quits": 0,
+          "current_rank": "Unranked",
+          "win_rate": 0.0,
+          "kdr": 0.09,
+          "stats": {
+            "final_deaths": 4,
+            "deaths": 11,
+            "beds_destroyed": 2,
+            "final_kills": 1,
+            "mid_emeralds": 14,
+            "kills": 1
+          }
+        },
+        "bridge_solos": {
+          "elo": 0,
+          "highest_elo": 0,
+          "season_peak_elo": 0,
+          "wins": 0,
+          "losses": 2,
+          "games_played": 2,
+          "quits": 0,
+          "current_rank": "Unranked",
+          "win_rate": 0.0,
+          "kdr": 0.41,
+          "stats": {
+            "kills": 7,
+            "deaths": 17,
+            "goals": 1
+          }
+        },
+        "skywars_squads": {
+          "elo": 12,
+          "highest_elo": 12,
+          "season_peak_elo": 12,
+          "wins": 1,
+          "losses": 0,
+          "games_played": 1,
+          "quits": 0,
+          "current_rank": "Unranked",
+          "win_rate": 100.0,
+          "kdr": 2.33,
+          "stats": {
+            "kills": 7,
+            "deaths": 3,
+            "mvp": 1
+          }
+        }
+      }
+    },
+    "11": {
+      "player_id": 11,
+      "ign": "ricemonster08",
+      "username": "ricemonster08",
+      "modes": {
+        "bedwars_squads": {
+          "elo": 0,
+          "highest_elo": 0,
+          "season_peak_elo": 0,
+          "wins": 0,
+          "losses": 0,
+          "games_played": 0,
+          "quits": 0,
+          "current_rank": "Unranked",
+          "win_rate": 0.0,
+          "kdr": 0.0,
+          "stats": {
+            "beds_destroyed": 0,
+            "final_kills": 0,
+            "final_deaths": 0,
+            "kills": 0,
+            "deaths": 0,
+            "mid_emeralds": 0,
+            "mvp": 0
+          }
+        },
+        "bedwars_duels": {
+          "elo": 12,
+          "highest_elo": 12,
+          "season_peak_elo": 12,
+          "wins": 1,
+          "losses": 0,
+          "games_played": 1,
+          "quits": 0,
+          "current_rank": "Unranked",
+          "win_rate": 100.0,
+          "kdr": 11.0,
+          "stats": {
+            "beds_destroyed": 5,
+            "final_kills": 3,
+            "mid_emeralds": 31,
+            "kills": 11,
+            "mvp": 5,
+            "final_deaths": 1,
+            "deaths": 1
+          }
+        },
+        "bridge_solos": {
+          "elo": 24,
+          "highest_elo": 24,
+          "season_peak_elo": 24,
+          "wins": 2,
+          "losses": 0,
+          "games_played": 2,
+          "quits": 0,
+          "current_rank": "Unranked",
+          "win_rate": 100.0,
+          "kdr": 2.33,
+          "stats": {
+            "goals": 7,
+            "kills": 21,
+            "deaths": 9,
+            "mvp": 2
+          }
+        },
+        "skywars_squads": {
+          "elo": 0,
+          "highest_elo": 0,
+          "season_peak_elo": 0,
+          "wins": 0,
+          "losses": 1,
+          "games_played": 1,
+          "quits": 0,
+          "current_rank": "Unranked",
+          "win_rate": 0.0,
+          "kdr": 1.25,
+          "stats": {
+            "kills": 5,
+            "deaths": 4
+          }
+        }
+      }
+    },
+    "13": {
+      "player_id": 13,
+      "ign": "sineart",
+      "username": "sineart",
+      "modes": {
+        "bedwars_squads": {
+          "elo": 0,
+          "highest_elo": 0,
+          "season_peak_elo": 0,
+          "wins": 0,
+          "losses": 0,
+          "games_played": 0,
+          "quits": 0,
+          "current_rank": "Unranked",
+          "win_rate": 0.0,
+          "kdr": 0.0,
+          "stats": {
+            "beds_destroyed": 0,
+            "final_kills": 0,
+            "final_deaths": 0,
+            "kills": 0,
+            "deaths": 0,
+            "mid_emeralds": 0,
+            "mvp": 0
+          }
+        },
+        "bridge_solos": {
+          "elo": 0,
+          "highest_elo": 0,
+          "season_peak_elo": 0,
+          "wins": 0,
+          "losses": 2,
+          "games_played": 2,
+          "quits": 0,
+          "current_rank": "Unranked",
+          "win_rate": 0.0,
+          "kdr": 0.5,
+          "stats": {
+            "goals": 5,
+            "kills": 8,
+            "deaths": 16
+          }
+        },
+        "skywars_squads": {
+          "elo": 12,
+          "highest_elo": 12,
+          "season_peak_elo": 12,
+          "wins": 1,
+          "losses": 0,
+          "games_played": 1,
+          "quits": 0,
+          "current_rank": "Unranked",
+          "win_rate": 100.0,
+          "kdr": 0.0,
+          "stats": {
+            "deaths": 2
+          }
+        }
+      }
+    },
+    "15": {
+      "player_id": 15,
+      "ign": "Softcorner8587",
+      "username": "Softcorner8587",
+      "modes": {
+        "bedwars_squads": {
+          "elo": 0,
+          "highest_elo": 0,
+          "season_peak_elo": 0,
+          "wins": 0,
+          "losses": 0,
+          "games_played": 0,
+          "quits": 0,
+          "current_rank": "Unranked",
+          "win_rate": 0.0,
+          "kdr": 0.0,
+          "stats": {
+            "beds_destroyed": 0,
+            "final_kills": 0,
+            "final_deaths": 0,
+            "kills": 0,
+            "deaths": 0,
+            "mid_emeralds": 0,
+            "mvp": 0
+          }
+        },
+        "bridge_solos": {
+          "elo": 24,
+          "highest_elo": 24,
+          "season_peak_elo": 24,
+          "wins": 2,
+          "losses": 0,
+          "games_played": 2,
+          "quits": 0,
+          "current_rank": "Unranked",
+          "win_rate": 100.0,
+          "kdr": 0.57,
+          "stats": {
+            "goals": 3,
+            "kills": 8,
+            "deaths": 14
+          }
+        },
+        "skywars_squads": {
+          "elo": 0,
+          "highest_elo": 0,
+          "season_peak_elo": 0,
+          "wins": 0,
+          "losses": 1,
+          "games_played": 1,
+          "quits": 0,
+          "current_rank": "Unranked",
+          "win_rate": 0.0,
+          "kdr": 0.0,
+          "stats": {
+            "deaths": 3
+          }
+        }
+      }
+    }
+  }
 }
