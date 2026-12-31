@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T07:36:07.035357+00:00",
+  "generated_at": "2026-12-31T14:31:07.949583+00:00",
   "summary": {
     "registered_players": 5,
     "ranked_players": 4,
@@ -56,8 +56,8 @@
         },
         "bridge_solos": {
           "elo": 0,
-          "highest_elo": 0,
-          "season_peak_elo": 0,
+          "highest_elo": 200,
+          "season_peak_elo": 200,
           "wins": 0,
           "losses": 2,
           "games_played": 2,

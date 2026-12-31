@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T07:36:07.035357+00:00",
-  "updated": "2026-12-31T07:36:07.035357+00:00",
+  "generated_at": "2026-12-31T14:31:07.949583+00:00",
+  "updated": "2026-12-31T14:31:07.949583+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -153,7 +153,7 @@
       "player_id": 17,
       "ign": "best rbw baser",
       "username": "best rbw baser",
-      "avatar_url": "discorddefault.jpg",
+      "avatar_url": "https://cdn.discordapp.com/avatars/670255932244099084/e6a79ad7e0cf1f170bdbb04cefdf2424.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 0,
@@ -226,7 +226,7 @@
       "mode_id": "bridge_solos",
       "game": "Bridge",
       "elo": 0,
-      "peak": 0,
+      "peak": 200,
       "wins": 0,
       "losses": 2,
       "games_played": 2,
