@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T05:05:49.010474+00:00",
+  "generated_at": "2026-12-31T07:36:07.035357+00:00",
   "summary": {
-    "registered_players": 4,
+    "registered_players": 5,
     "ranked_players": 4,
-    "leaderboard_entries": 14,
+    "leaderboard_entries": 15,
     "modes": 4
   },
   "modes": {
@@ -145,6 +145,32 @@
         "player_id": 15,
         "ign": "Softcorner8587",
         "username": "Softcorner8587",
+        "mode_id": "bedwars_squads",
+        "mode_name": "BedWars",
+        "elo": 0,
+        "highest_elo": 0,
+        "season_peak_elo": 0,
+        "wins": 0,
+        "losses": 0,
+        "games_played": 0,
+        "current_rank": "Unranked",
+        "win_rate": 0.0,
+        "kdr": 0.0,
+        "stats": {
+          "beds_destroyed": 0,
+          "final_kills": 0,
+          "final_deaths": 0,
+          "kills": 0,
+          "deaths": 0,
+          "mid_emeralds": 0,
+          "mvp": 0
+        }
+      },
+      {
+        "rank": 5,
+        "player_id": 17,
+        "ign": "best rbw baser",
+        "username": "best rbw baser",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
         "elo": 0,
