@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T16:59:19.176201+00:00",
-  "updated": "2027-01-01T16:59:19.176201+00:00",
+  "generated_at": "2027-01-01T17:05:30.180616+00:00",
+  "updated": "2027-01-01T17:05:30.180616+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -26,9 +26,9 @@
       "win_rate": 100.0,
       "kills": 11,
       "deaths": 1,
-      "final_kills": 3,
+      "final_kills": 4,
       "final_deaths": 1,
-      "beds": 5,
+      "beds": 6,
       "emeralds": 31,
       "mvps": 5,
       "tier": "Unranked",

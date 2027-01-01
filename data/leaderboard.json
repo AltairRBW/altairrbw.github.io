@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T16:59:19.176201+00:00",
+  "generated_at": "2027-01-01T17:05:30.180616+00:00",
   "summary": {
     "registered_players": 8,
     "ranked_players": 4,
@@ -26,8 +26,8 @@
         "win_rate": 100.0,
         "kdr": 11.0,
         "stats": {
-          "beds_destroyed": 5,
-          "final_kills": 3,
+          "beds_destroyed": 6,
+          "final_kills": 4,
           "mid_emeralds": 31,
           "kills": 11,
           "mvp": 5,
