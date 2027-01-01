@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T12:19:49.622159+00:00",
+  "generated_at": "2027-01-01T13:56:05.363090+00:00",
   "summary": {
-    "registered_players": 6,
+    "registered_players": 7,
     "ranked_players": 4,
-    "leaderboard_entries": 16,
+    "leaderboard_entries": 17,
     "modes": 4
   },
   "players": {
@@ -325,6 +325,34 @@
       "player_id": 18,
       "ign": "nokqrii",
       "username": "nokqrii",
+      "modes": {
+        "bedwars_squads": {
+          "elo": 0,
+          "highest_elo": 0,
+          "season_peak_elo": 0,
+          "wins": 0,
+          "losses": 0,
+          "games_played": 0,
+          "quits": 0,
+          "current_rank": "Unranked",
+          "win_rate": 0.0,
+          "kdr": 0.0,
+          "stats": {
+            "beds_destroyed": 0,
+            "final_kills": 0,
+            "final_deaths": 0,
+            "kills": 0,
+            "deaths": 0,
+            "mid_emeralds": 0,
+            "mvp": 0
+          }
+        }
+      }
+    },
+    "19": {
+      "player_id": 19,
+      "ign": "gpvi",
+      "username": "gpvi",
       "modes": {
         "bedwars_squads": {
           "elo": 0,
