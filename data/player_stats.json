@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T16:47:07.737791+00:00",
+  "generated_at": "2027-01-01T16:59:19.176201+00:00",
   "summary": {
     "registered_players": 8,
     "ranked_players": 4,
@@ -156,19 +156,20 @@
           }
         },
         "skywars_squads": {
-          "elo": 0,
-          "highest_elo": 0,
-          "season_peak_elo": 0,
-          "wins": 0,
+          "elo": 13,
+          "highest_elo": 13,
+          "season_peak_elo": 13,
+          "wins": 1,
           "losses": 1,
-          "games_played": 1,
+          "games_played": 2,
           "quits": 0,
           "current_rank": "Unranked",
-          "win_rate": 0.0,
-          "kdr": 1.25,
+          "win_rate": 50.0,
+          "kdr": 1.8,
           "stats": {
-            "kills": 5,
-            "deaths": 4
+            "kills": 9,
+            "deaths": 5,
+            "mvp": 1
           }
         }
       }
@@ -217,18 +218,19 @@
           }
         },
         "skywars_squads": {
-          "elo": 12,
+          "elo": 0,
           "highest_elo": 12,
           "season_peak_elo": 12,
           "wins": 1,
-          "losses": 0,
-          "games_played": 1,
+          "losses": 1,
+          "games_played": 2,
           "quits": 0,
           "current_rank": "Unranked",
-          "win_rate": 100.0,
-          "kdr": 0.0,
+          "win_rate": 50.0,
+          "kdr": 0.17,
           "stats": {
-            "deaths": 2
+            "deaths": 6,
+            "kills": 1
           }
         }
       }
