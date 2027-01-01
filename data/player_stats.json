@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T15:02:36.721158+00:00",
+  "generated_at": "2027-01-01T16:47:07.737791+00:00",
   "summary": {
     "registered_players": 8,
     "ranked_players": 4,
@@ -138,21 +138,21 @@
           }
         },
         "bridge_solos": {
-          "elo": 24,
-          "highest_elo": 24,
-          "season_peak_elo": 24,
-          "wins": 2,
+          "elo": 36,
+          "highest_elo": 36,
+          "season_peak_elo": 36,
+          "wins": 3,
           "losses": 0,
-          "games_played": 2,
+          "games_played": 3,
           "quits": 0,
           "current_rank": "Unranked",
           "win_rate": 100.0,
-          "kdr": 2.33,
+          "kdr": 1.94,
           "stats": {
-            "goals": 7,
-            "kills": 21,
-            "deaths": 9,
-            "mvp": 2
+            "goals": 12,
+            "kills": 33,
+            "deaths": 17,
+            "mvp": 3
           }
         },
         "skywars_squads": {
@@ -204,16 +204,16 @@
           "highest_elo": 0,
           "season_peak_elo": 0,
           "wins": 0,
-          "losses": 2,
-          "games_played": 2,
+          "losses": 3,
+          "games_played": 3,
           "quits": 0,
           "current_rank": "Unranked",
           "win_rate": 0.0,
-          "kdr": 0.5,
+          "kdr": 0.47,
           "stats": {
-            "goals": 5,
-            "kills": 8,
-            "deaths": 16
+            "goals": 8,
+            "kills": 14,
+            "deaths": 30
           }
         },
         "skywars_squads": {
