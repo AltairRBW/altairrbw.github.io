@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T15:20:49.189560+00:00",
-  "updated": "2027-01-01T15:20:49.189560+00:00",
+  "generated_at": "2027-01-01T15:39:00.145611+00:00",
+  "updated": "2027-01-01T15:39:00.145611+00:00",
   "season": "current",
   "game": "Altair Ranked",
   "summary": {
@@ -222,7 +222,7 @@
       "player_id": 20,
       "ign": "oh rynpower",
       "username": "oh rynpower",
-      "avatar_url": "discorddefault.jpg",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1511322351474839653/0862de8a3cc781406d47d443e0fee5a3.png?size=128",
       "mode_id": "bedwars_squads",
       "game": "BedWars",
       "elo": 0,
