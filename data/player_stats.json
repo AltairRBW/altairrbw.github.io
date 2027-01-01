@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T19:30:38.855513+00:00",
+  "generated_at": "2027-01-01T19:36:50.569436+00:00",
   "summary": {
     "registered_players": 12,
-    "ranked_players": 6,
-    "leaderboard_entries": 25,
+    "ranked_players": 8,
+    "leaderboard_entries": 27,
     "modes": 4
   },
   "players": {
@@ -39,19 +39,20 @@
           "highest_elo": 0,
           "season_peak_elo": 0,
           "wins": 0,
-          "losses": 1,
-          "games_played": 1,
+          "losses": 2,
+          "games_played": 2,
           "quits": 0,
           "current_rank": "Unranked",
           "win_rate": 0.0,
-          "kdr": 0.09,
+          "kdr": 0.27,
           "stats": {
-            "final_deaths": 5,
-            "deaths": 11,
+            "final_deaths": 6,
+            "deaths": 15,
             "beds_destroyed": 2,
             "final_kills": 2,
-            "mid_emeralds": 26,
-            "kills": 1
+            "mid_emeralds": 30,
+            "kills": 4,
+            "mvp": 1
           }
         },
         "bridge_solos": {
@@ -117,24 +118,24 @@
           }
         },
         "bedwars_duels": {
-          "elo": 24,
+          "elo": 11,
           "highest_elo": 24,
           "season_peak_elo": 24,
           "wins": 2,
-          "losses": 0,
-          "games_played": 2,
+          "losses": 1,
+          "games_played": 3,
           "quits": 0,
           "current_rank": "Unranked",
-          "win_rate": 100.0,
-          "kdr": 12.0,
+          "win_rate": 66.67,
+          "kdr": 2.0,
           "stats": {
             "beds_destroyed": 9,
             "final_kills": 6,
             "mid_emeralds": 40,
-            "kills": 12,
+            "kills": 16,
             "mvp": 7,
-            "final_deaths": 2,
-            "deaths": 1
+            "final_deaths": 3,
+            "deaths": 8
           }
         },
         "bridge_solos": {
@@ -535,6 +536,26 @@
             "mid_emeralds": 0,
             "mvp": 0
           }
+        },
+        "bedwars_duels": {
+          "elo": 13,
+          "highest_elo": 13,
+          "season_peak_elo": 13,
+          "wins": 1,
+          "losses": 0,
+          "games_played": 1,
+          "quits": 0,
+          "current_rank": "Unranked",
+          "win_rate": 100.0,
+          "kdr": 3.0,
+          "stats": {
+            "beds_destroyed": 1,
+            "mid_emeralds": 7,
+            "final_deaths": 1,
+            "final_kills": 1,
+            "kills": 3,
+            "deaths": 1
+          }
         }
       }
     },
@@ -562,6 +583,27 @@
             "deaths": 0,
             "mid_emeralds": 0,
             "mvp": 0
+          }
+        },
+        "bedwars_duels": {
+          "elo": 13,
+          "highest_elo": 13,
+          "season_peak_elo": 13,
+          "wins": 1,
+          "losses": 0,
+          "games_played": 1,
+          "quits": 0,
+          "current_rank": "Unranked",
+          "win_rate": 100.0,
+          "kdr": 1.33,
+          "stats": {
+            "final_kills": 3,
+            "mid_emeralds": 14,
+            "final_deaths": 1,
+            "beds_destroyed": 1,
+            "kills": 8,
+            "deaths": 6,
+            "mvp": 1
           }
         }
       }
