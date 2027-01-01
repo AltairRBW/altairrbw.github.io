@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T16:01:20.074631+00:00",
+  "generated_at": "2027-01-01T12:19:49.622159+00:00",
   "summary": {
     "registered_players": 6,
     "ranked_players": 4,
@@ -117,8 +117,8 @@
       {
         "rank": 3,
         "player_id": 13,
-        "ign": "sineart",
-        "username": "sineart",
+        "ign": "Sineart",
+        "username": "Sineart",
         "mode_id": "bedwars_squads",
         "mode_name": "BedWars",
         "elo": 0,
@@ -290,8 +290,8 @@
       {
         "rank": 4,
         "player_id": 13,
-        "ign": "sineart",
-        "username": "sineart",
+        "ign": "Sineart",
+        "username": "Sineart",
         "mode_id": "bridge_solos",
         "mode_name": "Bridge",
         "elo": 0,
@@ -336,8 +336,8 @@
       {
         "rank": 2,
         "player_id": 13,
-        "ign": "sineart",
-        "username": "sineart",
+        "ign": "Sineart",
+        "username": "Sineart",
         "mode_id": "skywars_squads",
         "mode_name": "SkyWars",
         "elo": 12,

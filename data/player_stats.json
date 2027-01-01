@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T16:01:20.074631+00:00",
+  "generated_at": "2027-01-01T12:19:49.622159+00:00",
   "summary": {
     "registered_players": 6,
     "ranked_players": 4,
@@ -175,8 +175,8 @@
     },
     "13": {
       "player_id": 13,
-      "ign": "sineart",
-      "username": "sineart",
+      "ign": "Sineart",
+      "username": "Sineart",
       "modes": {
         "bedwars_squads": {
           "elo": 0,
