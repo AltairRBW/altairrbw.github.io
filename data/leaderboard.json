@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T19:36:50.569436+00:00",
+  "generated_at": "2027-01-01T19:43:01.763012+00:00",
   "summary": {
     "registered_players": 12,
     "ranked_players": 8,
@@ -49,15 +49,15 @@
         "games_played": 1,
         "current_rank": "Unranked",
         "win_rate": 100.0,
-        "kdr": 1.33,
+        "kdr": 1.67,
         "stats": {
           "final_kills": 3,
           "mid_emeralds": 14,
           "final_deaths": 1,
           "beds_destroyed": 1,
-          "kills": 8,
+          "kills": 10,
           "deaths": 6,
-          "mvp": 1
+          "mvp": 2
         }
       },
       {
@@ -75,7 +75,7 @@
         "games_played": 3,
         "current_rank": "Unranked",
         "win_rate": 66.67,
-        "kdr": 2.0,
+        "kdr": 1.6,
         "stats": {
           "beds_destroyed": 9,
           "final_kills": 6,
@@ -83,7 +83,7 @@
           "kills": 16,
           "mvp": 7,
           "final_deaths": 3,
-          "deaths": 8
+          "deaths": 10
         }
       },
       {
