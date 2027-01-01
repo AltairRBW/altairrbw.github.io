@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T18:47:53.220651+00:00",
+  "generated_at": "2027-01-01T19:06:05.607402+00:00",
   "summary": {
-    "registered_players": 10,
-    "ranked_players": 4,
-    "leaderboard_entries": 21,
+    "registered_players": 11,
+    "ranked_players": 6,
+    "leaderboard_entries": 24,
     "modes": 4
   },
   "players": {
@@ -72,18 +72,18 @@
           }
         },
         "skywars_squads": {
-          "elo": 12,
-          "highest_elo": 12,
-          "season_peak_elo": 12,
-          "wins": 1,
+          "elo": 24,
+          "highest_elo": 24,
+          "season_peak_elo": 24,
+          "wins": 2,
           "losses": 0,
-          "games_played": 1,
+          "games_played": 2,
           "quits": 0,
           "current_rank": "Unranked",
           "win_rate": 100.0,
-          "kdr": 2.33,
+          "kdr": 3.33,
           "stats": {
-            "kills": 7,
+            "kills": 10,
             "deaths": 3,
             "mvp": 1
           }
@@ -156,20 +156,20 @@
           }
         },
         "skywars_squads": {
-          "elo": 13,
-          "highest_elo": 13,
-          "season_peak_elo": 13,
-          "wins": 1,
+          "elo": 25,
+          "highest_elo": 25,
+          "season_peak_elo": 25,
+          "wins": 2,
           "losses": 1,
-          "games_played": 2,
+          "games_played": 3,
           "quits": 0,
           "current_rank": "Unranked",
-          "win_rate": 50.0,
-          "kdr": 1.8,
+          "win_rate": 66.67,
+          "kdr": 3.4,
           "stats": {
-            "kills": 9,
+            "kills": 17,
             "deaths": 5,
-            "mvp": 1
+            "mvp": 2
           }
         }
       }
@@ -449,6 +449,21 @@
             "mid_emeralds": 0,
             "mvp": 0
           }
+        },
+        "skywars_squads": {
+          "elo": 0,
+          "highest_elo": 0,
+          "season_peak_elo": 0,
+          "wins": 0,
+          "losses": 1,
+          "games_played": 1,
+          "quits": 0,
+          "current_rank": "Unranked",
+          "win_rate": 0.0,
+          "kdr": 0.0,
+          "stats": {
+            "deaths": 6
+          }
         }
       }
     },
@@ -456,6 +471,49 @@
       "player_id": 22,
       "ign": "ilikesambosa",
       "username": "ilikesambosa",
+      "modes": {
+        "bedwars_squads": {
+          "elo": 0,
+          "highest_elo": 0,
+          "season_peak_elo": 0,
+          "wins": 0,
+          "losses": 0,
+          "games_played": 0,
+          "quits": 0,
+          "current_rank": "Unranked",
+          "win_rate": 0.0,
+          "kdr": 0.0,
+          "stats": {
+            "beds_destroyed": 0,
+            "final_kills": 0,
+            "final_deaths": 0,
+            "kills": 0,
+            "deaths": 0,
+            "mid_emeralds": 0,
+            "mvp": 0
+          }
+        },
+        "skywars_squads": {
+          "elo": 0,
+          "highest_elo": 0,
+          "season_peak_elo": 0,
+          "wins": 0,
+          "losses": 1,
+          "games_played": 1,
+          "quits": 0,
+          "current_rank": "Unranked",
+          "win_rate": 0.0,
+          "kdr": 0.0,
+          "stats": {
+            "deaths": 5
+          }
+        }
+      }
+    },
+    "23": {
+      "player_id": 23,
+      "ign": "Fakeemoji1319",
+      "username": "Fakeemoji1319",
       "modes": {
         "bedwars_squads": {
           "elo": 0,
